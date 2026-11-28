@@ -1,0 +1,5477 @@
+{
+  "meta": {
+    "course": "Python Academy – 4-boʻlim: Boshqaruv oqimi",
+    "bank": "exam",
+    "language": "uzbek",
+    "bo_lim": 4,
+    "total_questions_in_bank": 228,
+    "practical_problems": 20,
+    "questions_per_part": {
+      "1": 114,
+      "2": 114
+    },
+    "type_distribution": {
+      "single_choice": 118,
+      "true_false": 24,
+      "multiple_choice": 21,
+      "output": 45,
+      "fill_blank": 20
+    },
+    "difficulty_distribution": {
+      "easy": 62,
+      "medium": 118,
+      "hard": 48
+    },
+    "rules": "Faqat 4-boʻlim (va takrorlash uchun 3-boʻlim) mavzulari; kodlar 3–4-boʻlim darslarida koʻrsatilgan konstruksiyalar bilan cheklangan."
+  },
+  "topics_distribution": {
+    "4.1 if / elif / else": 29,
+    "4.2 Ichma-ich if va pass": 21,
+    "4.3 match-case": 21,
+    "4.4 for sikli va for…else": 27,
+    "4.5 Ichma-ich sikllar": 24,
+    "4.6 while sikli va cheksiz sikllar": 25,
+    "4.7 Iterable obyektlar": 25,
+    "4.8 range()": 24,
+    "3.1 Arifmetik operatorlar": 4,
+    "3.2 Qiymat berish operatorlari": 3,
+    "3.3 Taqqoslash operatorlari": 3,
+    "3.4 Mantiqiy operatorlar": 3,
+    "3.5 is va in operatorlari": 3,
+    "3.6 Bitli operatorlar": 4,
+    "3.7 Ternar operator": 3,
+    "3.8 Operatorlar ustuvorligi": 3,
+    "3.9 Zanjirli taqqoslash": 3,
+    "3.10 Qisqa tutashuv (short-circuit)": 3
+  },
+  "questions": [
+    {
+      "id": 1,
+      "uid": "E-1-001",
+      "part": 1,
+      "topic": "Arifmetik operatorlar",
+      "topic_number": "3.1",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "3.1.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndaqiqa = 395\nprint(daqiqa // 60, \"soat\", daqiqa % 60, \"daqiqa\")\n```",
+      "code": "daqiqa = 395\nprint(daqiqa // 60, \"soat\", daqiqa % 60, \"daqiqa\")",
+      "options": [
+        "A) 6 soat 5 daqiqa",
+        "B) 7 soat 35 daqiqa",
+        "C) 6 soat 395 daqiqa",
+        "D) 6 soat 35 daqiqa"
+      ],
+      "correct_answer": "D",
+      "explanation": "395 daqiqa = 6 soat (360) va qolgan 35 daqiqa: `//` — butun qism, `%` — qoldiq."
+    },
+    {
+      "id": 2,
+      "uid": "E-1-002",
+      "part": 1,
+      "topic": "Arifmetik operatorlar",
+      "topic_number": "3.1",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.1.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(10 / 4, 10 // 4)\n```",
+      "code": "print(10 / 4, 10 // 4)",
+      "options": [
+        "A) 2.5 2.5",
+        "B) 2.0 2",
+        "C) 2 2",
+        "D) 2.5 2"
+      ],
+      "correct_answer": "D",
+      "explanation": "`/` kasr natija beradi (2.5), `//` esa butun qismini oladi (2)."
+    },
+    {
+      "id": 3,
+      "uid": "E-1-003",
+      "part": 1,
+      "topic": "Arifmetik operatorlar",
+      "topic_number": "3.1",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.1.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 9035\nprint(n % 10, n // 10 % 10)\n```",
+      "code": "n = 9035\nprint(n % 10, n // 10 % 10)",
+      "options": [
+        "A) 3 5",
+        "B) 9 0",
+        "C) 5 3",
+        "D) 5 903"
+      ],
+      "correct_answer": "C",
+      "explanation": "`n % 10` — oxirgi raqam (5); `n // 10` — 903, uning oxirgi raqami 3."
+    },
+    {
+      "id": 4,
+      "uid": "E-1-004",
+      "part": 1,
+      "topic": "Arifmetik operatorlar",
+      "topic_number": "3.1",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.1.r"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nbola = 0\nprint(12 // bola)\n```",
+      "code": "bola = 0\nprint(12 // bola)",
+      "options": [
+        "A) ZeroDivisionError xatosi chiqadi",
+        "B) Ekranga `0` chiqadi",
+        "C) Ekranga `inf` chiqadi",
+        "D) Ekranga `12` chiqadi"
+      ],
+      "correct_answer": "A",
+      "explanation": "Nolga boʻlish (`/`, `//`, `%`) har doim ZeroDivisionError beradi."
+    },
+    {
+      "id": 5,
+      "uid": "E-1-005",
+      "part": 1,
+      "topic": "Qiymat berish operatorlari",
+      "topic_number": "3.2",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.2.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 10\nx += 5\nx *= 2\nx -= 4\nx //= 3\nprint(x)\n```",
+      "code": "x = 10\nx += 5\nx *= 2\nx -= 4\nx //= 3\nprint(x)",
+      "options": [
+        "A) 26",
+        "B) 9",
+        "C) 8",
+        "D) 8.67"
+      ],
+      "correct_answer": "C",
+      "explanation": "10 → 15 → 30 → 26 → 26 // 3 = 8."
+    },
+    {
+      "id": 6,
+      "uid": "E-1-006",
+      "part": 1,
+      "topic": "Qiymat berish operatorlari",
+      "topic_number": "3.2",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "3.2.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ns = \"ab\"\ns *= 3\nprint(s)\n```",
+      "code": "s = \"ab\"\ns *= 3\nprint(s)",
+      "options": [
+        "A) aaabbb",
+        "B) ababab",
+        "C) ab ab ab",
+        "D) ab3"
+      ],
+      "correct_answer": "B",
+      "explanation": "Satr `*=` bilan takrorlanadi: «ab» uch marta."
+    },
+    {
+      "id": 7,
+      "uid": "E-1-007",
+      "part": 1,
+      "topic": "Qiymat berish operatorlari",
+      "topic_number": "3.2",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "3.2.r"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nx = 5\nx++\nprint(x)\n```",
+      "code": "x = 5\nx++\nprint(x)",
+      "options": [
+        "A) Ekranga `5` chiqadi",
+        "B) Ekranga `6` chiqadi",
+        "C) NameError xatosi chiqadi",
+        "D) SyntaxError xatosi chiqadi"
+      ],
+      "correct_answer": "D",
+      "explanation": "Pythonda `x++` yoʻq — oshirish uchun `x += 1` yoziladi."
+    },
+    {
+      "id": 8,
+      "uid": "E-1-008",
+      "part": 1,
+      "topic": "Taqqoslash operatorlari",
+      "topic_number": "3.3",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.3.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(\"10\" < \"9\", 10 < 9)\n```",
+      "code": "print(\"10\" < \"9\", 10 < 9)",
+      "options": [
+        "A) True False",
+        "B) False False",
+        "C) True True",
+        "D) False True"
+      ],
+      "correct_answer": "A",
+      "explanation": "Satrlar belgi-belgi solishtiriladi: «1» < «9» — True. Sonlar esa qiymati boʻyicha: 10 < 9 — False."
+    },
+    {
+      "id": 9,
+      "uid": "E-1-009",
+      "part": 1,
+      "topic": "Taqqoslash operatorlari",
+      "topic_number": "3.3",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.3.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(\"5\" == 5, 5 == 5.0)\n```",
+      "code": "print(\"5\" == 5, 5 == 5.0)",
+      "options": [
+        "A) False True",
+        "B) True True",
+        "C) True False",
+        "D) False False"
+      ],
+      "correct_answer": "A",
+      "explanation": "Satr va son hech qachon teng emas. Lekin 5 va 5.0 qiymati boʻyicha teng."
+    },
+    {
+      "id": 10,
+      "uid": "E-1-010",
+      "part": 1,
+      "topic": "Taqqoslash operatorlari",
+      "topic_number": "3.3",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "3.3.r"
+      ],
+      "question": "`=` — taqqoslash operatori, `==` esa oʻzgaruvchiga qiymat beradi.",
+      "correct_answer": "False",
+      "explanation": "Aksincha: `=` qiymat beradi, `==` taqqoslaydi. Ularni adashtirish eng koʻp uchraydigan xatolardan biri."
+    },
+    {
+      "id": 11,
+      "uid": "E-1-011",
+      "part": 1,
+      "topic": "Mantiqiy operatorlar",
+      "topic_number": "3.4",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.4.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(not True or True)\n```",
+      "code": "print(not True or True)",
+      "options": [
+        "A) None",
+        "B) False",
+        "C) True",
+        "D) 0"
+      ],
+      "correct_answer": "C",
+      "explanation": "`not` avval bajariladi: not True = False, soʻng False or True = True."
+    },
+    {
+      "id": 12,
+      "uid": "E-1-012",
+      "part": 1,
+      "topic": "Mantiqiy operatorlar",
+      "topic_number": "3.4",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.4.r"
+      ],
+      "question": "`a = True`, `b = False` boʻlsa, qaysi ifodalar **True** boʻladi?",
+      "options": [
+        "A) `not a or b`",
+        "B) `a or b`",
+        "C) `not b`",
+        "D) `a and b`"
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "explanation": "`a or b` = True; `not b` = True; `a and b` = False; `not a or b` = False or False = False."
+    },
+    {
+      "id": 13,
+      "uid": "E-1-013",
+      "part": 1,
+      "topic": "Mantiqiy operatorlar",
+      "topic_number": "3.4",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "3.4.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nyosh = 16\ntalaba = False\nchegirma = yosh < 18 or talaba\nprint(chegirma)\n```",
+      "code": "yosh = 16\ntalaba = False\nchegirma = yosh < 18 or talaba\nprint(chegirma)",
+      "correct_answer": "True",
+      "explanation": "`16 < 18` rost, `or` esa bittasi rost boʻlsa ham True beradi."
+    },
+    {
+      "id": 14,
+      "uid": "E-1-014",
+      "part": 1,
+      "topic": "is va in operatorlari",
+      "topic_number": "3.5",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "3.5.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(3 in [1, 2, 3], \"x\" not in \"abc\")\n```",
+      "code": "print(3 in [1, 2, 3], \"x\" not in \"abc\")",
+      "options": [
+        "A) False False",
+        "B) True True",
+        "C) True False",
+        "D) False True"
+      ],
+      "correct_answer": "B",
+      "explanation": "3 roʻyxatda bor — True; «x» «abc» da yoʻq, shuning uchun `not in` — True."
+    },
+    {
+      "id": 15,
+      "uid": "E-1-015",
+      "part": 1,
+      "topic": "is va in operatorlari",
+      "topic_number": "3.5",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.5.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnarx = {\"non\": 4000, \"sut\": 12000}\nprint(\"non\" in narx, 4000 in narx)\n```",
+      "code": "narx = {\"non\": 4000, \"sut\": 12000}\nprint(\"non\" in narx, 4000 in narx)",
+      "options": [
+        "A) False True",
+        "B) False False",
+        "C) True False",
+        "D) True True"
+      ],
+      "correct_answer": "C",
+      "explanation": "Lugʻatda `in` faqat **kalitlarni** tekshiradi: «non» — kalit (True), 4000 — qiymat (False)."
+    },
+    {
+      "id": 16,
+      "uid": "E-1-016",
+      "part": 1,
+      "topic": "is va in operatorlari",
+      "topic_number": "3.5",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "3.5.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\na = [1, 2]\nb = [1, 2]\nc = a\nprint(a == b, a is b, a is c)\n```",
+      "code": "a = [1, 2]\nb = [1, 2]\nc = a\nprint(a == b, a is b, a is c)",
+      "options": [
+        "A) True True True",
+        "B) True False True",
+        "C) True False False",
+        "D) False False True"
+      ],
+      "correct_answer": "B",
+      "explanation": "`a == b` qiymatlar teng (True); `a is b` — ikki xil roʻyxat (False); `c` — `a` ning oʻzi (True)."
+    },
+    {
+      "id": 17,
+      "uid": "E-1-017",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.1.c1",
+        "4.1.c2"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nharorat = 24\nif harorat > 30:\n    print(\"Issiq\")\nprint(\"Tugadi\")\n```",
+      "code": "harorat = 24\nif harorat > 30:\n    print(\"Issiq\")\nprint(\"Tugadi\")",
+      "options": [
+        "A) Issiq Tugadi",
+        "B) Issiq",
+        "C) Tugadi",
+        "D) Hech narsa chiqmaydi"
+      ],
+      "correct_answer": "C",
+      "explanation": "24 > 30 yolgʻon — `if` bloki oʻtkazib yuboriladi. Chekinishsiz yozilgan `print` har doim ishlaydi: Tugadi."
+    },
+    {
+      "id": 18,
+      "uid": "E-1-018",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.1.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsoat = 9\nif soat < 12:\n    print(\"Xayrli tong\")\nelse:\n    print(\"Xayrli kun\")\n```",
+      "code": "soat = 9\nif soat < 12:\n    print(\"Xayrli tong\")\nelse:\n    print(\"Xayrli kun\")",
+      "options": [
+        "A) Xayrli kun",
+        "B) Xayrli tong Xayrli kun",
+        "C) Hech narsa chiqmaydi",
+        "D) Xayrli tong"
+      ],
+      "correct_answer": "D",
+      "explanation": "9 < 12 rost, shuning uchun faqat `if` tarmogʻi bajariladi; `else` ishlamaydi."
+    },
+    {
+      "id": 19,
+      "uid": "E-1-019",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nball = 71\nif ball >= 86:\n    baho = 5\nelif ball >= 71:\n    baho = 4\nelif ball >= 56:\n    baho = 3\nelse:\n    baho = 2\nprint(\"Baho:\", baho)\n```",
+      "code": "ball = 71\nif ball >= 86:\n    baho = 5\nelif ball >= 71:\n    baho = 4\nelif ball >= 56:\n    baho = 3\nelse:\n    baho = 2\nprint(\"Baho:\", baho)",
+      "options": [
+        "A) Baho: 2",
+        "B) Baho: 4",
+        "C) Baho: 5",
+        "D) Baho: 3"
+      ],
+      "correct_answer": "B",
+      "explanation": "71 >= 86 yolgʻon, keyingi shart 71 >= 71 esa rost (chegara qiymati kiradi) — baho 4. Qolgan tarmoqlar tekshirilmaydi."
+    },
+    {
+      "id": 20,
+      "uid": "E-1-020",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nyosh = 25\nif yosh >= 18:\n    print(\"katta\")\nelif yosh >= 21:\n    print(\"21 dan oshgan\")\nelse:\n    print(\"yosh\")\n```",
+      "code": "yosh = 25\nif yosh >= 18:\n    print(\"katta\")\nelif yosh >= 21:\n    print(\"21 dan oshgan\")\nelse:\n    print(\"yosh\")",
+      "options": [
+        "A) yosh",
+        "B) katta",
+        "C) katta 21 dan oshgan",
+        "D) 21 dan oshgan"
+      ],
+      "correct_answer": "B",
+      "explanation": "Birinchi shart (25 >= 18) rost, shuning uchun `elif` tekshirilmaydi. Shartlar tartibi muhim: kattasi avval yozilishi kerak edi."
+    },
+    {
+      "id": 21,
+      "uid": "E-1-021",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c4",
+        "4.1.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 10\nif x > 5:\n    print(\"A\")\nif x > 8:\n    print(\"B\")\nelif x > 20:\n    print(\"C\")\n```",
+      "code": "x = 10\nif x > 5:\n    print(\"A\")\nif x > 8:\n    print(\"B\")\nelif x > 20:\n    print(\"C\")",
+      "correct_answer": "A\nB",
+      "explanation": "Ikkita alohida `if` — ikkalasi ham tekshiriladi: `A` chiqadi. Ikkinchisi `elif` bilan bogʻlangan: 10 > 8 rost, shuning uchun `B`, `C` esa tekshirilmaydi."
+    },
+    {
+      "id": 22,
+      "uid": "E-1-022",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c1"
+      ],
+      "question": "`x = 15` boʻlsa, qaysi shartlar **rost**, yaʼni `if` bloki bajariladi?",
+      "options": [
+        "A) `x % 5 == 0`",
+        "B) `x < 15`",
+        "C) `x % 2 == 0`",
+        "D) `x > 10`"
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "15 > 10 rost; 15 juft emas; 15 % 5 == 0 rost; 15 < 15 yolgʻon (teng)."
+    },
+    {
+      "id": 23,
+      "uid": "E-1-023",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.1.c5"
+      ],
+      "question": "`if / elif / else` zanjirida `elif` bloklari istalgancha boʻlishi mumkin, `else` esa eng koʻpi bilan bitta.",
+      "correct_answer": "True",
+      "explanation": "`elif` cheksiz koʻp boʻlishi mumkin; `else` — oxirgi, ixtiyoriy va faqat bitta."
+    },
+    {
+      "id": 24,
+      "uid": "E-1-024",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c1"
+      ],
+      "question": "`if x > 5` qatorining oxiriga ikki nuqta qoʻyilmasa, dastur `SyntaxError` bilan toʻxtaydi.",
+      "correct_answer": "True",
+      "explanation": "`if`, `elif`, `else` qatorlari ikki nuqta bilan tugashi shart — usiz kod ishga tushmaydi."
+    },
+    {
+      "id": 25,
+      "uid": "E-1-025",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.1.c1"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nx = 8\nif x > 5\n    print(\"katta\")\n```",
+      "code": "x = 8\nif x > 5\n    print(\"katta\")",
+      "options": [
+        "A) SyntaxError xatosi chiqadi",
+        "B) Hech narsa chiqmaydi",
+        "C) NameError xatosi chiqadi",
+        "D) IndentationError xatosi chiqadi"
+      ],
+      "correct_answer": "A",
+      "explanation": "`if` qatoridan keyin ikki nuqta yetishmayapti — bu sintaksis xatosi."
+    },
+    {
+      "id": 26,
+      "uid": "E-1-026",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c1"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nx = 8\nif x > 5:\nprint(\"katta\")\n```",
+      "code": "x = 8\nif x > 5:\nprint(\"katta\")",
+      "options": [
+        "A) IndentationError xatosi chiqadi",
+        "B) SyntaxError xatosi chiqadi",
+        "C) NameError xatosi chiqadi",
+        "D) Ekranga `katta` chiqadi"
+      ],
+      "correct_answer": "A",
+      "explanation": "`if` dan keyingi blok chekinish bilan yozilishi shart; chekinish yoʻq — IndentationError."
+    },
+    {
+      "id": 27,
+      "uid": "E-1-027",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c1"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nx = 8\nif x = 5:\n    print(\"besh\")\n```",
+      "code": "x = 8\nif x = 5:\n    print(\"besh\")",
+      "options": [
+        "A) Hech narsa chiqmaydi",
+        "B) TypeError xatosi chiqadi",
+        "C) NameError xatosi chiqadi",
+        "D) SyntaxError xatosi chiqadi"
+      ],
+      "correct_answer": "D",
+      "explanation": "Shartda `=` (qiymat berish) emas, `==` (taqqoslash) kerak. `if x = 5:` — sintaksis xatosi."
+    },
+    {
+      "id": 28,
+      "uid": "E-1-028",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.1.c4"
+      ],
+      "question": "Boʻsh joyga qaysi kalit soʻz yoziladi?\n\n```python\nball = 65\nif ball >= 86:\n    print(5)\n____ ball >= 56:\n    print(3)\nelse:\n    print(2)\n```",
+      "code": "ball = 65\nif ball >= 86:\n    print(5)\n____ ball >= 56:\n    print(3)\nelse:\n    print(2)",
+      "correct_answer": "elif",
+      "explanation": "Oraliqdagi qoʻshimcha shart `elif` bilan yoziladi."
+    },
+    {
+      "id": 29,
+      "uid": "E-1-029",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.1.c1"
+      ],
+      "question": "Parol tekshiruvi uchun boʻsh joyga qaysi operator yoziladi?\n\n```python\nparol = \"1234\"\nif parol ____ \"1234\":\n    print(\"Kirdi\")\nelse:\n    print(\"Rad etildi\")\n```",
+      "code": "parol = \"1234\"\nif parol ____ \"1234\":\n    print(\"Kirdi\")\nelse:\n    print(\"Rad etildi\")",
+      "correct_answer": "==",
+      "explanation": "Qiymatlarni solishtirish uchun `==` ishlatiladi; `=` qiymat beradi."
+    },
+    {
+      "id": 30,
+      "uid": "E-1-030",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.1.c7"
+      ],
+      "question": "Foydalanuvchi `1200` kiritdi. Dastur nima chiqaradi?\n\n```python\nkvt = int(input())\nif kvt <= 200:\n    summa = kvt * 600\nelif kvt <= 1000:\n    summa = 200 * 600 + (kvt - 200) * 900\nelse:\n    summa = 200 * 600 + 800 * 900 + (kvt - 1000) * 1350\nprint(f\"Tolov: {summa:,} som\")\n```",
+      "code": "kvt = int(input())\nif kvt <= 200:\n    summa = kvt * 600\nelif kvt <= 1000:\n    summa = 200 * 600 + (kvt - 200) * 900\nelse:\n    summa = 200 * 600 + 800 * 900 + (kvt - 1000) * 1350\nprint(f\"Tolov: {summa:,} som\")",
+      "correct_answer": "Tolov: 1,110,000 som",
+      "explanation": "1200 kVt: birinchi 200 ta × 600 = 120 000, keyingi 800 ta × 900 = 720 000, qolgan 200 ta × 1350 = 270 000. Jami 1 110 000 (chiqishda minglar vergul bilan ajratiladi: 1,110,000).",
+      "stdin": "1200"
+    },
+    {
+      "id": 31,
+      "uid": "E-1-031",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.1.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nism = \"\"\nif ism:\n    print(\"Ism bor\")\nelse:\n    print(\"Ism kiritilmagan\")\n```",
+      "code": "ism = \"\"\nif ism:\n    print(\"Ism bor\")\nelse:\n    print(\"Ism kiritilmagan\")",
+      "options": [
+        "A) Xato",
+        "B) Ism bor",
+        "C) Ism kiritilmagan",
+        "D) Ism kiritilmagan Ism bor"
+      ],
+      "correct_answer": "C",
+      "explanation": "Boʻsh satr shartda yolgʻon (False) hisoblanadi, shuning uchun `else` bajariladi."
+    },
+    {
+      "id": 32,
+      "uid": "E-1-032",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c6"
+      ],
+      "question": "Quyidagi qiymatlardan qaysilari `if` shartida **rost** hisoblanadi?",
+      "options": [
+        "A) `0`",
+        "B) `\"\"`",
+        "C) `-1`",
+        "D) `\"salom\"`"
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "explanation": "Nol va boʻsh satr yolgʻon, qolgan qiymatlar (manfiy son ham, matn ham) rost hisoblanadi."
+    },
+    {
+      "id": 33,
+      "uid": "E-1-033",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c4",
+        "4.1.c7"
+      ],
+      "question": "Foydalanuvchi `15` kiritdi. Dastur nima chiqaradi?\n\n```python\nyosh = int(input())\nif yosh < 13:\n    print(\"bola\")\nelif yosh < 18:\n    print(\"osmir\")\nelse:\n    print(\"katta\")\n```",
+      "code": "yosh = int(input())\nif yosh < 13:\n    print(\"bola\")\nelif yosh < 18:\n    print(\"osmir\")\nelse:\n    print(\"katta\")",
+      "correct_answer": "osmir",
+      "explanation": "15 < 13 yolgʻon, 15 < 18 rost — ikkinchi tarmoq: osmir.",
+      "stdin": "15"
+    },
+    {
+      "id": 34,
+      "uid": "E-1-034",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.1.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 12\nif n % 2 == 0:\n    print(\"juft\")\nelif n % 3 == 0:\n    print(\"3 ga bolinadi\")\nelse:\n    print(\"boshqa\")\n```",
+      "code": "n = 12\nif n % 2 == 0:\n    print(\"juft\")\nelif n % 3 == 0:\n    print(\"3 ga bolinadi\")\nelse:\n    print(\"boshqa\")",
+      "options": [
+        "A) juft",
+        "B) 3 ga bolinadi",
+        "C) boshqa",
+        "D) juft 3 ga bolinadi"
+      ],
+      "correct_answer": "A",
+      "explanation": "12 ham juft, ham 3 ga boʻlinadi, lekin faqat **birinchi** rost tarmoq bajariladi: juft."
+    },
+    {
+      "id": 35,
+      "uid": "E-1-035",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.1.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nyil = 1900\nif yil % 400 == 0:\n    print(\"kabisa\")\nelif yil % 100 == 0:\n    print(\"oddiy\")\nelif yil % 4 == 0:\n    print(\"kabisa\")\nelse:\n    print(\"oddiy\")\n```",
+      "code": "yil = 1900\nif yil % 400 == 0:\n    print(\"kabisa\")\nelif yil % 100 == 0:\n    print(\"oddiy\")\nelif yil % 4 == 0:\n    print(\"kabisa\")\nelse:\n    print(\"oddiy\")",
+      "options": [
+        "A) kabisa",
+        "B) Xato",
+        "C) oddiy",
+        "D) kabisa oddiy"
+      ],
+      "correct_answer": "C",
+      "explanation": "1900 % 400 != 0, lekin 1900 % 100 == 0 — ikkinchi tarmoq: oddiy yil. Shartlar tartibi natijani belgilaydi."
+    },
+    {
+      "id": 36,
+      "uid": "E-1-036",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c4",
+        "4.1.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnarx = 250000\nif narx >= 500000:\n    chegirma = 20\nelif narx >= 200000:\n    chegirma = 10\nelse:\n    chegirma = 0\nprint(narx - narx * chegirma // 100)\n```",
+      "code": "narx = 250000\nif narx >= 500000:\n    chegirma = 20\nelif narx >= 200000:\n    chegirma = 10\nelse:\n    chegirma = 0\nprint(narx - narx * chegirma // 100)",
+      "options": [
+        "A) 225000",
+        "B) 200000",
+        "C) 250000",
+        "D) 25000"
+      ],
+      "correct_answer": "A",
+      "explanation": "250 000 ≥ 200 000 — 10% chegirma: 250000 − 25000 = 225000."
+    },
+    {
+      "id": 37,
+      "uid": "E-1-037",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.1.c1",
+        "4.1.c3"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nx = 3\nif x > 5:\n    natija = \"katta\"\nprint(natija)\n```",
+      "code": "x = 3\nif x > 5:\n    natija = \"katta\"\nprint(natija)",
+      "options": [
+        "A) TypeError xatosi chiqadi",
+        "B) Ekranga `katta` chiqadi",
+        "C) SyntaxError xatosi chiqadi",
+        "D) NameError xatosi chiqadi"
+      ],
+      "correct_answer": "D",
+      "explanation": "Shart yolgʻon boʻlgani uchun `natija` oʻzgaruvchisi hech qachon yaratilmadi — unga murojaat NameError beradi."
+    },
+    {
+      "id": 38,
+      "uid": "E-1-038",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.1.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\na = 4\nb = 9\nif a > b:\n    katta = a\nelse:\n    katta = b\nprint(\"Katta:\", katta)\n```",
+      "code": "a = 4\nb = 9\nif a > b:\n    katta = a\nelse:\n    katta = b\nprint(\"Katta:\", katta)",
+      "options": [
+        "A) Katta: 9",
+        "B) Katta: 4",
+        "C) Katta: 5",
+        "D) Katta: 13"
+      ],
+      "correct_answer": "A",
+      "explanation": "4 > 9 yolgʻon, `else` ishlaydi: katta = 9."
+    },
+    {
+      "id": 39,
+      "uid": "E-1-039",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.1.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nharorat = 24\nyomgir = True\nif harorat > 18 and not yomgir:\n    print(\"Sayr\")\nelif yomgir:\n    print(\"Uyda\")\nelse:\n    print(\"Sovuq\")\n```",
+      "code": "harorat = 24\nyomgir = True\nif harorat > 18 and not yomgir:\n    print(\"Sayr\")\nelif yomgir:\n    print(\"Uyda\")\nelse:\n    print(\"Sovuq\")",
+      "options": [
+        "A) Sayr",
+        "B) Sovuq",
+        "C) Uyda",
+        "D) Sayr Uyda"
+      ],
+      "correct_answer": "C",
+      "explanation": "`harorat > 18 and not yomgir` = True and False = False. Keyingi shart `yomgir` rost: Uyda."
+    },
+    {
+      "id": 40,
+      "uid": "E-1-040",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.1.c1"
+      ],
+      "question": "Pythonda `if` blokining chegarasini figurali qavs `{ }` emas, chekinish (boʻsh joylar) belgilaydi.",
+      "correct_answer": "True",
+      "explanation": "Python bloklarni chekinish bilan ajratadi; odatda 4 ta boʻsh joy ishlatiladi."
+    },
+    {
+      "id": 41,
+      "uid": "E-1-041",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c2"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsoat = 13\nif soat < 12:\n    print(\"Ertalab\")\nprint(\"Soat:\", soat)\nif soat >= 12:\n    print(\"Tushdan keyin\")\n```",
+      "code": "soat = 13\nif soat < 12:\n    print(\"Ertalab\")\nprint(\"Soat:\", soat)\nif soat >= 12:\n    print(\"Tushdan keyin\")",
+      "correct_answer": "Soat: 13\nTushdan keyin",
+      "explanation": "Birinchi `if` yolgʻon, lekin chekinishsiz `print` ishlaydi; ikkinchi `if` rost. Natija: Soat: 13 / Tushdan keyin."
+    },
+    {
+      "id": 42,
+      "uid": "E-1-042",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = -4\nif x > 0:\n    print(\"musbat\")\nelif x < 0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\n```",
+      "code": "x = -4\nif x > 0:\n    print(\"musbat\")\nelif x < 0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")",
+      "options": [
+        "A) manfiy",
+        "B) musbat",
+        "C) manfiy nol",
+        "D) nol"
+      ],
+      "correct_answer": "A",
+      "explanation": "−4 > 0 yolgʻon; −4 < 0 rost: manfiy."
+    },
+    {
+      "id": 43,
+      "uid": "E-1-043",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c4"
+      ],
+      "question": "Quyidagi kodda `x` ning qaysi qiymatlarida ekranga **B** chiqadi?",
+      "options": [
+        "A) `7`",
+        "B) `10`",
+        "C) `11`",
+        "D) `4`"
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "`x > 10` rost boʻlsa — A; aks holda `x > 5` rost boʻlsa — B. Demak 6 dan 10 gacha (10 ham) B beradi; 4 — C, 11 — A."
+    },
+    {
+      "id": 44,
+      "uid": "E-1-044",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c4"
+      ],
+      "question": "Baho shkalasi: `ball >= 86` → 5, `ball >= 71` → 4, `ball >= 56` → 3, aks holda 2. Qaysi ballar **4** baho oladi?",
+      "options": [
+        "A) `70`",
+        "B) `71`",
+        "C) `85`",
+        "D) `86`"
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "explanation": "71 dan 85 gacha (ikkala chegara ham) — baho 4. 70 → 3, 86 → 5."
+    },
+    {
+      "id": 45,
+      "uid": "E-1-045",
+      "part": 1,
+      "topic": "if / elif / else",
+      "topic_number": "4.1",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.1.c5"
+      ],
+      "question": "Pythonda `elif` oʻrniga `else if` deb yozish mumkin.",
+      "correct_answer": "False",
+      "explanation": "Pythonda faqat `elif` ishlatiladi; `else if` — sintaksis xatosi."
+    },
+    {
+      "id": 46,
+      "uid": "E-1-046",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.2.c1",
+        "4.2.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nuser = \"ali\"\npin = 4321\nif user == \"ali\":\n    if pin == 4321:\n        print(\"Xush kelibsiz\")\n    else:\n        print(\"PIN notogri\")\nelse:\n    print(\"Foydalanuvchi yoq\")\n```",
+      "code": "user = \"ali\"\npin = 4321\nif user == \"ali\":\n    if pin == 4321:\n        print(\"Xush kelibsiz\")\n    else:\n        print(\"PIN notogri\")\nelse:\n    print(\"Foydalanuvchi yoq\")",
+      "options": [
+        "A) Xush kelibsiz",
+        "B) Xush kelibsiz PIN notogri",
+        "C) PIN notogri",
+        "D) Foydalanuvchi yoq"
+      ],
+      "correct_answer": "A",
+      "explanation": "Tashqi shart rost, ichki shart ham rost: Xush kelibsiz."
+    },
+    {
+      "id": 47,
+      "uid": "E-1-047",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c1",
+        "4.2.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nuser = \"ali\"\npin = 1111\nif user == \"ali\":\n    if pin == 4321:\n        print(\"Xush kelibsiz\")\n    else:\n        print(\"PIN notogri\")\nelse:\n    print(\"Foydalanuvchi yoq\")\n```",
+      "code": "user = \"ali\"\npin = 1111\nif user == \"ali\":\n    if pin == 4321:\n        print(\"Xush kelibsiz\")\n    else:\n        print(\"PIN notogri\")\nelse:\n    print(\"Foydalanuvchi yoq\")",
+      "correct_answer": "PIN notogri",
+      "explanation": "Tashqi shart rost, ichki shart yolgʻon — ichki `else` ishlaydi: PIN notogri."
+    },
+    {
+      "id": 48,
+      "uid": "E-1-048",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nuser = \"vali\"\npin = 4321\nif user == \"ali\":\n    if pin == 4321:\n        print(\"Xush kelibsiz\")\n    else:\n        print(\"PIN notogri\")\nelse:\n    print(\"Foydalanuvchi yoq\")\n```",
+      "code": "user = \"vali\"\npin = 4321\nif user == \"ali\":\n    if pin == 4321:\n        print(\"Xush kelibsiz\")\n    else:\n        print(\"PIN notogri\")\nelse:\n    print(\"Foydalanuvchi yoq\")",
+      "options": [
+        "A) PIN notogri",
+        "B) Xush kelibsiz",
+        "C) Foydalanuvchi yoq",
+        "D) Foydalanuvchi yoq Xush kelibsiz"
+      ],
+      "correct_answer": "C",
+      "explanation": "Tashqi shart yolgʻon — ichki `if` umuman tekshirilmaydi, tashqi `else` bajariladi: Foydalanuvchi yoq."
+    },
+    {
+      "id": 49,
+      "uid": "E-1-049",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c3"
+      ],
+      "question": "Ichki `if` ning `else` qismi boʻlmasa, ichma-ich `if` ni `and` bilan bitta shartga birlashtirish mumkin (natija oʻzgarmaydi).",
+      "correct_answer": "True",
+      "explanation": "`if a:` ichida `if b:` — faqat `a` va `b` ikkalasi rost boʻlsa ishlaydi, bu `if a and b:` bilan bir xil."
+    },
+    {
+      "id": 50,
+      "uid": "E-1-050",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.2.c3"
+      ],
+      "question": "Qaysi holatda ichma-ich `if` ni `and` bilan oddiy qilib boʻlmaydi?",
+      "options": [
+        "A) Ichki shartning oʻz `else` qismi boʻlsa",
+        "B) Tashqi shart sonlarni taqqoslasa",
+        "C) Ichki blokda `print` boʻlsa",
+        "D) Ichki shart `==` ishlatsa"
+      ],
+      "correct_answer": "A",
+      "explanation": "Ichki `else` faqat «tashqi rost, ichki yolgʻon» holatini ushlaydi; bitta `and` shart buni alohida ajrata olmaydi."
+    },
+    {
+      "id": 51,
+      "uid": "E-1-051",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = -2\nif x > 0:\n    pass\nelse:\n    print(\"manfiy\")\nprint(\"ishladi\")\n```",
+      "code": "x = -2\nif x > 0:\n    pass\nelse:\n    print(\"manfiy\")\nprint(\"ishladi\")",
+      "correct_answer": "manfiy\nishladi",
+      "explanation": "`pass` — hech narsa qilmaydi. −2 > 0 yolgʻon, shuning uchun `else` ishlaydi, soʻng chekinishsiz `print`: manfiy / ishladi."
+    },
+    {
+      "id": 52,
+      "uid": "E-1-052",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c5"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nx = 5\nif x > 0:\nelse:\n    print(\"manfiy\")\n```",
+      "code": "x = 5\nif x > 0:\nelse:\n    print(\"manfiy\")",
+      "options": [
+        "A) Ekranga `manfiy` chiqadi",
+        "B) SyntaxError xatosi chiqadi",
+        "C) IndentationError xatosi chiqadi",
+        "D) NameError xatosi chiqadi"
+      ],
+      "correct_answer": "C",
+      "explanation": "Pythonda blok boʻsh boʻlishi mumkin emas — vaqtincha joy tutish uchun `pass` yoziladi."
+    },
+    {
+      "id": 53,
+      "uid": "E-1-053",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.2.c5"
+      ],
+      "question": "`pass` buyrugʻi hech qanday amal bajarmaydi — u faqat boʻsh blokni toʻldirish uchun kerak.",
+      "correct_answer": "True",
+      "explanation": "`pass` — «hozircha hech narsa» degan joy egallovchi."
+    },
+    {
+      "id": 54,
+      "uid": "E-1-054",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.2.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\na, b = 5, 2\nif a > 3:\n    if b > 3:\n        print(\"1\")\nelse:\n    print(\"2\")\nprint(\"3\")\n```",
+      "code": "a, b = 5, 2\nif a > 3:\n    if b > 3:\n        print(\"1\")\nelse:\n    print(\"2\")\nprint(\"3\")",
+      "options": [
+        "A) 2",
+        "B) 2 3",
+        "C) 1",
+        "D) 3"
+      ],
+      "correct_answer": "D",
+      "explanation": "Tashqi shart rost, ichki shart yolgʻon va ichki `else` yoʻq. Tashqi `else` ishlamaydi. Faqat oxirgi `print`: 3."
+    },
+    {
+      "id": 55,
+      "uid": "E-1-055",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.2.c1",
+        "4.2.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\na, b = 2, 5\nif a > 3:\n    if b > 3:\n        print(\"1\")\n    else:\n        print(\"2\")\nelse:\n    print(\"3\")\n```",
+      "code": "a, b = 2, 5\nif a > 3:\n    if b > 3:\n        print(\"1\")\n    else:\n        print(\"2\")\nelse:\n    print(\"3\")",
+      "options": [
+        "A) 2",
+        "B) 3",
+        "C) 1 3",
+        "D) 1"
+      ],
+      "correct_answer": "B",
+      "explanation": "`a > 3` yolgʻon — tashqi `else` ishlaydi, ichki shart tekshirilmaydi."
+    },
+    {
+      "id": 56,
+      "uid": "E-1-056",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c6"
+      ],
+      "question": "Foydalanuvchi `Toshkent` va `80000` kiritdi. Dastur nima chiqaradi?\n\n```python\nshahar = input()\nsumma = int(input())\nif shahar == \"Toshkent\":\n    if summa >= 100000:\n        narx = 0\n    else:\n        narx = 15000\nelse:\n    narx = 35000\nprint(\"Yetkazish:\", narx)\n```",
+      "code": "shahar = input()\nsumma = int(input())\nif shahar == \"Toshkent\":\n    if summa >= 100000:\n        narx = 0\n    else:\n        narx = 15000\nelse:\n    narx = 35000\nprint(\"Yetkazish:\", narx)",
+      "correct_answer": "Yetkazish: 15000",
+      "explanation": "Shahar `Toshkent`, summa 100000 dan kam — ichki `else`: yetkazish 15000.",
+      "stdin": "Toshkent\n80000"
+    },
+    {
+      "id": 57,
+      "uid": "E-1-057",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.2.c1",
+        "4.2.c2"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nyosh = 20\nguvohnoma = True\nsugurta = False\nif yosh >= 18:\n    if guvohnoma:\n        if sugurta:\n            print(\"Yurish mumkin\")\n        else:\n            print(\"Sugurta kerak\")\n    else:\n        print(\"Guvohnoma kerak\")\nelse:\n    print(\"Yosh kichik\")\n```",
+      "code": "yosh = 20\nguvohnoma = True\nsugurta = False\nif yosh >= 18:\n    if guvohnoma:\n        if sugurta:\n            print(\"Yurish mumkin\")\n        else:\n            print(\"Sugurta kerak\")\n    else:\n        print(\"Guvohnoma kerak\")\nelse:\n    print(\"Yosh kichik\")",
+      "options": [
+        "A) Yurish mumkin",
+        "B) Yosh kichik",
+        "C) Guvohnoma kerak",
+        "D) Sugurta kerak"
+      ],
+      "correct_answer": "D",
+      "explanation": "Uchala daraja ketma-ket tekshiriladi: yosh va guvohnoma rost, sugurta yolgʻon — eng ichki `else`: Sugurta kerak."
+    },
+    {
+      "id": 58,
+      "uid": "E-1-058",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.2.c3"
+      ],
+      "question": "Ikkala shartni bitta `if` ga birlashtirish uchun boʻsh joyga nima yoziladi?\n\n```python\nyosh = 20\nguvohnoma = True\nif yosh >= 18 ____ guvohnoma:\n    print(\"Haydash mumkin\")\n```",
+      "code": "yosh = 20\nguvohnoma = True\nif yosh >= 18 ____ guvohnoma:\n    print(\"Haydash mumkin\")",
+      "correct_answer": "and",
+      "explanation": "Ikkala shart ham rost boʻlishi kerak — `and`."
+    },
+    {
+      "id": 59,
+      "uid": "E-1-059",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.2.c2"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\na = 4\nb = 7\nif a > 0:\n    if b > 0:\n    print(\"ikkalasi musbat\")\n```",
+      "code": "a = 4\nb = 7\nif a > 0:\n    if b > 0:\n    print(\"ikkalasi musbat\")",
+      "options": [
+        "A) SyntaxError xatosi chiqadi",
+        "B) NameError xatosi chiqadi",
+        "C) Ekranga `ikkalasi musbat` chiqadi",
+        "D) IndentationError xatosi chiqadi"
+      ],
+      "correct_answer": "D",
+      "explanation": "Har bir yangi daraja oʻz chekinishiga ega boʻlishi kerak: ichki `if` dan keyingi qator yana 4 ta boʻsh joyga surilishi lozim."
+    },
+    {
+      "id": 60,
+      "uid": "E-1-060",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nmavjud = True\nnarx = 90000\npul = 75000\nif mavjud:\n    if narx <= pul:\n        print(\"Sotib olindi\")\n    else:\n        print(\"Pul yetmaydi\")\nelse:\n    print(\"Mahsulot qolmagan\")\n```",
+      "code": "mavjud = True\nnarx = 90000\npul = 75000\nif mavjud:\n    if narx <= pul:\n        print(\"Sotib olindi\")\n    else:\n        print(\"Pul yetmaydi\")\nelse:\n    print(\"Mahsulot qolmagan\")",
+      "options": [
+        "A) Sotib olindi",
+        "B) Pul yetmaydi",
+        "C) Mahsulot qolmagan",
+        "D) Pul yetadi"
+      ],
+      "correct_answer": "B",
+      "explanation": "Mahsulot bor, lekin 90000 > 75000: ichki `else` ishlaydi — Pul yetmaydi."
+    },
+    {
+      "id": 61,
+      "uid": "E-1-061",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.2.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 15\nif x > 10:\n    if x % 2 == 0:\n        print(\"A\")\n    elif x % 3 == 0:\n        print(\"B\")\n    else:\n        print(\"C\")\n```",
+      "code": "x = 15\nif x > 10:\n    if x % 2 == 0:\n        print(\"A\")\n    elif x % 3 == 0:\n        print(\"B\")\n    else:\n        print(\"C\")",
+      "options": [
+        "A) A B",
+        "B) A",
+        "C) C",
+        "D) B"
+      ],
+      "correct_answer": "D",
+      "explanation": "15 > 10 rost; 15 juft emas; 15 % 3 == 0 rost — ichki `elif` bajariladi: B."
+    },
+    {
+      "id": 62,
+      "uid": "E-1-062",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c1",
+        "4.2.c2"
+      ],
+      "question": "Quyidagi gaplardan qaysilari ichma-ich `if` haqida **toʻgʻri**?",
+      "options": [
+        "A) Ichki `if` faqat tashqi shart rost boʻlganda tekshiriladi",
+        "B) Ichki blok tashqi blokdan yana 4 ta boʻsh joy oʻngda yoziladi",
+        "C) Ichki `if` har doim tashqi shartdan oldin tekshiriladi",
+        "D) Ichma-ich `if` lar soni 2 tadan oshmasligi kerak"
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Ichki shart tashqi shart rost boʻlsagina baholanadi; har bir daraja qoʻshimcha chekinish talab qiladi; chuqurlik Pythonda cheklanmagan."
+    },
+    {
+      "id": 63,
+      "uid": "E-1-063",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "output",
+      "difficulty": "easy",
+      "concepts": [
+        "4.2.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 3\nif x > 0:\n    print(\"musbat\")\n    if x > 2:\n        print(\"katta\")\nprint(\"tamom\")\n```",
+      "code": "x = 3\nif x > 0:\n    print(\"musbat\")\n    if x > 2:\n        print(\"katta\")\nprint(\"tamom\")",
+      "correct_answer": "musbat\nkatta\ntamom",
+      "explanation": "Ikkala shart rost: ichki `print` ham bajariladi. Natija: musbat / katta / tamom."
+    },
+    {
+      "id": 64,
+      "uid": "E-1-064",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c4"
+      ],
+      "question": "Quyidagi kodning `else` qismi qaysi `if` ga tegishli? (`else` chekinishi bilan `if b > 0:` bir xil)\n\n```python\na, b = 1, 0\nif a > 0:\n    if b > 0:\n        print(\"1\")\n    else:\n        print(\"2\")\n```",
+      "code": "a, b = 1, 0\nif a > 0:\n    if b > 0:\n        print(\"1\")\n    else:\n        print(\"2\")",
+      "options": [
+        "A) Ikkalasiga",
+        "B) Hech qaysisiga",
+        "C) Ichki `if b > 0:` ga",
+        "D) Tashqi `if a > 0:` ga"
+      ],
+      "correct_answer": "C",
+      "explanation": "Python `else` ning qaysi `if` ga tegishli ekanini chekinish bilan aniqlaydi — bir xil darajadagi `if` ga."
+    },
+    {
+      "id": 65,
+      "uid": "E-1-065",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.2.c1",
+        "4.2.c3"
+      ],
+      "question": "Quyidagi kodda `(a, b)` ning qaysi juftliklarida **Ikkalasi musbat** chiqadi?",
+      "options": [
+        "A) `(1, 1)`",
+        "B) `(3, 5)`",
+        "C) `(3, -1)`",
+        "D) `(-2, 4)`"
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Ichki shart faqat tashqi shart (`a > 0`) rost boʻlganda tekshiriladi; ikkalasi ham musbat boʻlishi kerak."
+    },
+    {
+      "id": 66,
+      "uid": "E-1-066",
+      "part": 1,
+      "topic": "Ichma-ich if va pass",
+      "topic_number": "4.2",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.2.c5"
+      ],
+      "question": "Faqat `pass` yozilgan `if` bloki xatosiz ishlaydi.",
+      "correct_answer": "True",
+      "explanation": "`pass` — boʻsh blokni toʻldiradi, shuning uchun xato boʻlmaydi."
+    },
+    {
+      "id": 67,
+      "uid": "E-1-067",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.3.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nraqam = 2\nmatch raqam:\n    case 1:\n        print(\"bir\")\n    case 2:\n        print(\"ikki\")\n    case _:\n        print(\"boshqa\")\n```",
+      "code": "raqam = 2\nmatch raqam:\n    case 1:\n        print(\"bir\")\n    case 2:\n        print(\"ikki\")\n    case _:\n        print(\"boshqa\")",
+      "options": [
+        "A) bir",
+        "B) ikki",
+        "C) boshqa",
+        "D) ikki boshqa"
+      ],
+      "correct_answer": "B",
+      "explanation": "`raqam` qiymati `case 2` ga mos keladi: ikki."
+    },
+    {
+      "id": 68,
+      "uid": "E-1-068",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c2"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 9\nmatch x:\n    case 1:\n        print(\"bir\")\n    case 2:\n        print(\"ikki\")\nprint(\"Tamom\")\n```",
+      "code": "x = 9\nmatch x:\n    case 1:\n        print(\"bir\")\n    case 2:\n        print(\"ikki\")\nprint(\"Tamom\")",
+      "options": [
+        "A) ikki Tamom",
+        "B) bir Tamom",
+        "C) Tamom",
+        "D) Hech narsa chiqmaydi"
+      ],
+      "correct_answer": "C",
+      "explanation": "Hech bir `case` mos kelmadi va `case _` yoʻq — `match` ichida hech narsa bajarilmaydi. Faqat keyingi `print` ishlaydi: Tamom."
+    },
+    {
+      "id": 69,
+      "uid": "E-1-069",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.3.c2"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nkun = 6\nmatch kun:\n    case 1:\n        print(\"Dushanba\")\n    case 2:\n        print(\"Seshanba\")\n    case _:\n        print(\"Boshqa kun\")\n```",
+      "code": "kun = 6\nmatch kun:\n    case 1:\n        print(\"Dushanba\")\n    case 2:\n        print(\"Seshanba\")\n    case _:\n        print(\"Boshqa kun\")",
+      "options": [
+        "A) Dushanba Boshqa kun",
+        "B) Seshanba",
+        "C) Boshqa kun",
+        "D) Dushanba"
+      ],
+      "correct_answer": "C",
+      "explanation": "6 hech bir aniq qiymatga mos emas — `case _` (qolgan hamma holatlar) ishlaydi: Boshqa kun."
+    },
+    {
+      "id": 70,
+      "uid": "E-1-070",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\noy = 2\nmatch oy:\n    case 12 | 1 | 2:\n        print(\"Qish\")\n    case 3 | 4 | 5:\n        print(\"Bahor\")\n    case 6 | 7 | 8:\n        print(\"Yoz\")\n    case _:\n        print(\"Kuz\")\n```",
+      "code": "oy = 2\nmatch oy:\n    case 12 | 1 | 2:\n        print(\"Qish\")\n    case 3 | 4 | 5:\n        print(\"Bahor\")\n    case 6 | 7 | 8:\n        print(\"Yoz\")\n    case _:\n        print(\"Kuz\")",
+      "options": [
+        "A) Bahor",
+        "B) Qish",
+        "C) Kuz",
+        "D) Yoz"
+      ],
+      "correct_answer": "B",
+      "explanation": "`|` — «yoki». 2 soni birinchi `case` dagi qiymatlardan biri: Qish."
+    },
+    {
+      "id": 71,
+      "uid": "E-1-071",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nkomanda = \"stop\"\nmatch komanda:\n    case \"start\":\n        print(\"Boshlandi\")\n    case \"stop\":\n        print(\"Toxtadi\")\n    case _:\n        print(\"Nomalum\")\n```",
+      "code": "komanda = \"stop\"\nmatch komanda:\n    case \"start\":\n        print(\"Boshlandi\")\n    case \"stop\":\n        print(\"Toxtadi\")\n    case _:\n        print(\"Nomalum\")",
+      "options": [
+        "A) Nomalum",
+        "B) Boshlandi Toxtadi",
+        "C) Toxtadi",
+        "D) Boshlandi"
+      ],
+      "correct_answer": "C",
+      "explanation": "`match` satrlar bilan ham ishlaydi: «stop» ga mos `case` bajariladi."
+    },
+    {
+      "id": 72,
+      "uid": "E-1-072",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nball = 71\nmatch ball:\n    case b if b >= 86:\n        print(5)\n    case b if b >= 71:\n        print(4)\n    case _:\n        print(3)\n```",
+      "code": "ball = 71\nmatch ball:\n    case b if b >= 86:\n        print(5)\n    case b if b >= 71:\n        print(4)\n    case _:\n        print(3)",
+      "options": [
+        "A) 4",
+        "B) 3",
+        "C) 71",
+        "D) 5"
+      ],
+      "correct_answer": "A",
+      "explanation": "71 >= 86 yolgʻon, 71 >= 71 rost — ikkinchi `case` (guard: `if` sharti bilan): 4."
+    },
+    {
+      "id": 73,
+      "uid": "E-1-073",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.3.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnuqta = (3, 0)\nmatch nuqta:\n    case (0, 0):\n        print(\"Markaz\")\n    case (0, y):\n        print(\"Y oqida, y =\", y)\n    case (x, 0):\n        print(\"X oqida, x =\", x)\n    case (x, y):\n        print(\"Boshqa joyda\")\n```",
+      "code": "nuqta = (3, 0)\nmatch nuqta:\n    case (0, 0):\n        print(\"Markaz\")\n    case (0, y):\n        print(\"Y oqida, y =\", y)\n    case (x, 0):\n        print(\"X oqida, x =\", x)\n    case (x, y):\n        print(\"Boshqa joyda\")",
+      "correct_answer": "X oqida, x = 3",
+      "explanation": "Kortej «ochiladi»: (3, 0) birinchi ikkita naqshga mos kelmaydi, uchinchisiga mos — `x` = 3 ga bogʻlanadi. Natija: X oqida, x = 3."
+    },
+    {
+      "id": 74,
+      "uid": "E-1-074",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.3.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnuqta = (2, 5)\nmatch nuqta:\n    case (0, 0):\n        print(\"Markaz\")\n    case (0, y):\n        print(\"Y oqida\")\n    case (x, 0):\n        print(\"X oqida\")\n    case (x, y):\n        print(\"Boshqa joyda:\", x, y)\n```",
+      "code": "nuqta = (2, 5)\nmatch nuqta:\n    case (0, 0):\n        print(\"Markaz\")\n    case (0, y):\n        print(\"Y oqida\")\n    case (x, 0):\n        print(\"X oqida\")\n    case (x, y):\n        print(\"Boshqa joyda:\", x, y)",
+      "correct_answer": "Boshqa joyda: 2 5",
+      "explanation": "Birinchi uchta naqsh mos emas; oxirgisi har qanday juftlikka mos keladi va `x`, `y` ga qiymat beradi: Boshqa joyda: 2 5."
+    },
+    {
+      "id": 75,
+      "uid": "E-1-075",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.3.c2",
+        "4.3.c7"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nx = 1\nmatch x:\n    case _:\n        print(\"hamma\")\n    case 1:\n        print(\"bir\")\n```",
+      "code": "x = 1\nmatch x:\n    case _:\n        print(\"hamma\")\n    case 1:\n        print(\"bir\")",
+      "options": [
+        "A) IndentationError xatosi chiqadi",
+        "B) NameError xatosi chiqadi",
+        "C) Ekranga `hamma` chiqadi",
+        "D) SyntaxError xatosi chiqadi"
+      ],
+      "correct_answer": "D",
+      "explanation": "`case _` hamma narsaga mos keladi, shuning uchun u oxirgi boʻlishi kerak — undan keyingi `case` ga hech qachon yetib boʻlmaydi."
+    },
+    {
+      "id": 76,
+      "uid": "E-1-076",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.3.c8"
+      ],
+      "question": "`match-case` faqat Python 3.10 va undan yangi versiyalarda ishlaydi.",
+      "correct_answer": "True",
+      "explanation": "Eski versiyalarda `match` buyrugʻi yoʻq; kurs ichidagi Python esa yangi versiya."
+    },
+    {
+      "id": 77,
+      "uid": "E-1-077",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c3"
+      ],
+      "question": "`case 1 | 2 | 3:` yozuvida `|` belgisi «yoki» maʼnosida ishlatilib, uchala qiymatdan biriga mos kelishni bildiradi.",
+      "correct_answer": "True",
+      "explanation": "Bir nechta qiymat bitta `case` ga `|` bilan birlashtiriladi."
+    },
+    {
+      "id": 78,
+      "uid": "E-1-078",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.3.c2"
+      ],
+      "question": "`match-case` da «boshqa hamma holatlar» (`else` kabi) qaysi yozuv bilan ifodalanadi?",
+      "options": [
+        "A) `case _:`",
+        "B) `default:`",
+        "C) `else:`",
+        "D) `case *:`"
+      ],
+      "correct_answer": "A",
+      "explanation": "Pastki chiziq `_` — «istalgan qiymat» naqshi; u odatda oxirgi `case` boʻladi."
+    },
+    {
+      "id": 79,
+      "uid": "E-1-079",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.3.c2"
+      ],
+      "question": "Boʻsh joyga qaysi yozuv kerak (qolgan hamma qiymatlar uchun)?\n\n```python\noy = 15\nmatch oy:\n    case 1:\n        print(\"Yanvar\")\n    case ____:\n        print(\"Boshqa\")\n```",
+      "code": "oy = 15\nmatch oy:\n    case 1:\n        print(\"Yanvar\")\n    case ____:\n        print(\"Boshqa\")",
+      "correct_answer": "_",
+      "explanation": "Qolgan hamma holatlar uchun `case _:` yoziladi."
+    },
+    {
+      "id": 80,
+      "uid": "E-1-080",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c3"
+      ],
+      "question": "Boʻsh joyga qaysi belgi kerak (6, 7 yoki 8 boʻlsa Yoz)?\n\n```python\noy = 7\nmatch oy:\n    case 6 ____ 7 | 8:\n        print(\"Yoz\")\n    case _:\n        print(\"Boshqa\")\n```",
+      "code": "oy = 7\nmatch oy:\n    case 6 ____ 7 | 8:\n        print(\"Yoz\")\n    case _:\n        print(\"Boshqa\")",
+      "correct_answer": "|",
+      "explanation": "Bir nechta qiymat `|` bilan ajratiladi."
+    },
+    {
+      "id": 81,
+      "uid": "E-1-081",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 1\nmatch x:\n    case 1:\n        print(\"A\")\n    case 1:\n        print(\"B\")\n    case _:\n        print(\"C\")\n```",
+      "code": "x = 1\nmatch x:\n    case 1:\n        print(\"A\")\n    case 1:\n        print(\"B\")\n    case _:\n        print(\"C\")",
+      "options": [
+        "A) B",
+        "B) C",
+        "C) A",
+        "D) A B"
+      ],
+      "correct_answer": "C",
+      "explanation": "`match` birinchi mos kelgan `case` ni bajaradi va tugaydi — keyingilariga oʻtmaydi (qolgan qiymatlar tekshirilmaydi): A."
+    },
+    {
+      "id": 82,
+      "uid": "E-1-082",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c4"
+      ],
+      "question": "Foydalanuvchi `chiqish` kiritdi. Dastur nima chiqaradi?\n\n```python\nbuyruq = input()\nmatch buyruq:\n    case \"salom\":\n        print(\"Assalomu alaykum!\")\n    case \"chiqish\":\n        print(\"Xayr!\")\n    case _:\n        print(\"Nomalum buyruq\")\n```",
+      "code": "buyruq = input()\nmatch buyruq:\n    case \"salom\":\n        print(\"Assalomu alaykum!\")\n    case \"chiqish\":\n        print(\"Xayr!\")\n    case _:\n        print(\"Nomalum buyruq\")",
+      "correct_answer": "Xayr!",
+      "explanation": "«chiqish» ikkinchi `case` ga mos keladi: Xayr!.",
+      "stdin": "chiqish"
+    },
+    {
+      "id": 83,
+      "uid": "E-1-083",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c3"
+      ],
+      "question": "`oy` ning qaysi qiymatlarida dastur `Yoz` chiqaradi? (`case 6 | 7 | 8:` → Yoz, `case _:` → Boshqa)",
+      "options": [
+        "A) `8`",
+        "B) `6`",
+        "C) `5`",
+        "D) `9`"
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Faqat 6, 7, 8 «Yoz» beradi; 5 va 9 `case _` ga tushadi."
+    },
+    {
+      "id": 84,
+      "uid": "E-1-084",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c1"
+      ],
+      "question": "Qaysi holatda `match-case` uzun `if / elif` zanjiridan qulayroq?",
+      "options": [
+        "A) Sikl yozishda",
+        "B) Bitta oʻzgaruvchini koʻp aniq qiymatlar bilan solishtirishda",
+        "C) Sonlarni qoʻshishda",
+        "D) Faqat ikki variant boʻlganda"
+      ],
+      "correct_answer": "B",
+      "explanation": "`match` bitta qiymatni bir nechta variantga solishtirish uchun ixcham va oʻqilishi oson."
+    },
+    {
+      "id": 85,
+      "uid": "E-1-085",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c3",
+        "4.3.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nkun = \"yakshanba\"\nmatch kun:\n    case \"shanba\" | \"yakshanba\":\n        print(\"Dam olish\")\n    case _:\n        print(\"Ish kuni\")\n```",
+      "code": "kun = \"yakshanba\"\nmatch kun:\n    case \"shanba\" | \"yakshanba\":\n        print(\"Dam olish\")\n    case _:\n        print(\"Ish kuni\")",
+      "options": [
+        "A) Ish kuni",
+        "B) Dam olish Ish kuni",
+        "C) Dam olish",
+        "D) yakshanba"
+      ],
+      "correct_answer": "C",
+      "explanation": "`|` satrlar bilan ham ishlaydi: «yakshanba» birinchi `case` ga mos keladi — Dam olish."
+    },
+    {
+      "id": 86,
+      "uid": "E-1-086",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.3.c3",
+        "4.3.c4"
+      ],
+      "question": "`kun` ning qaysi qiymatlarida dastur **Dam olish** chiqaradi? (`case \"shanba\" | \"yakshanba\":` → Dam olish, `case _:` → Ish kuni)",
+      "options": [
+        "A) `\"yakshanba\"`",
+        "B) `\"juma\"`",
+        "C) `\"dushanba\"`",
+        "D) `\"shanba\"`"
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Faqat `|` bilan sanalgan ikki qiymat birinchi `case` ga mos keladi; qolganlari `case _` ga tushadi."
+    },
+    {
+      "id": 87,
+      "uid": "E-1-087",
+      "part": 1,
+      "topic": "match-case",
+      "topic_number": "4.3",
+      "type": "true_false",
+      "difficulty": "hard",
+      "concepts": [
+        "4.3.c2"
+      ],
+      "question": "`match-case` da hech bir `case` mos kelmasa va `case _` yoʻq boʻlsa, dastur xato bilan toʻxtaydi.",
+      "correct_answer": "False",
+      "explanation": "Xato boʻlmaydi — `match` shunchaki hech narsa bajarmaydi va dastur davom etadi."
+    },
+    {
+      "id": 88,
+      "uid": "E-1-088",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "output",
+      "difficulty": "easy",
+      "concepts": [
+        "4.4.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor mahsulot in [\"non\", \"sut\", \"tuxum\"]:\n    print(\"Sotib ol:\", mahsulot)\n```",
+      "code": "for mahsulot in [\"non\", \"sut\", \"tuxum\"]:\n    print(\"Sotib ol:\", mahsulot)",
+      "correct_answer": "Sotib ol: non\nSotib ol: sut\nSotib ol: tuxum",
+      "explanation": "`for` roʻyxatning har bir elementi uchun blokni bir marta bajaradi: uchta qator."
+    },
+    {
+      "id": 89,
+      "uid": "E-1-089",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.4.c2",
+        "4.4.c10"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor h in \"olma\":\n    print(h, end=\"-\")\n```",
+      "code": "for h in \"olma\":\n    print(h, end=\"-\")",
+      "options": [
+        "A) o-l-m-a",
+        "B) a-m-l-o-",
+        "C) o-l-m-a-",
+        "D) olma-"
+      ],
+      "correct_answer": "C",
+      "explanation": "Satr ustida `for` har bir belgini beradi; `end=\"-\"` har bir belgidan keyin chiziq qoʻyadi (yangi qator oʻrniga)."
+    },
+    {
+      "id": 90,
+      "uid": "E-1-090",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.4.c3",
+        "4.4.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\njami = 0\nfor i in range(1, 5):\n    jami += i\nprint(jami)\n```",
+      "code": "jami = 0\nfor i in range(1, 5):\n    jami += i\nprint(jami)",
+      "options": [
+        "A) 4",
+        "B) 6",
+        "C) 15",
+        "D) 10"
+      ],
+      "correct_answer": "D",
+      "explanation": "range(1, 5) → 1, 2, 3, 4; yigʻindi 10. Oxirgi qiymat (5) kirmaydi."
+    },
+    {
+      "id": 91,
+      "uid": "E-1-091",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnarxlar = [12000, 4500, 8000, 30000]\njami = 0\nqimmat = 0\nfor n in narxlar:\n    jami += n\n    if n > 10000:\n        qimmat += 1\nprint(\"Jami:\", jami, \"| qimmat:\", qimmat)\n```",
+      "code": "narxlar = [12000, 4500, 8000, 30000]\njami = 0\nqimmat = 0\nfor n in narxlar:\n    jami += n\n    if n > 10000:\n        qimmat += 1\nprint(\"Jami:\", jami, \"| qimmat:\", qimmat)",
+      "correct_answer": "Jami: 54500 | qimmat: 2",
+      "explanation": "Yigʻindi 12000 + 4500 + 8000 + 30000 = 54500; 10000 dan kattalar ikkita (12000 va 30000)."
+    },
+    {
+      "id": 92,
+      "uid": "E-1-092",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor n in range(1, 10):\n    if n % 4 == 0:\n        break\n    print(n)\n```",
+      "code": "for n in range(1, 10):\n    if n % 4 == 0:\n        break\n    print(n)",
+      "correct_answer": "1\n2\n3",
+      "explanation": "`break` n = 4 da sikldan butunlay chiqaradi — faqat 1, 2, 3 chop etiladi."
+    },
+    {
+      "id": 93,
+      "uid": "E-1-093",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor n in range(1, 8):\n    if n % 3 == 0:\n        continue\n    print(n, end=\" \")\n```",
+      "code": "for n in range(1, 8):\n    if n % 3 == 0:\n        continue\n    print(n, end=\" \")",
+      "options": [
+        "A) 1 2 4 5 7 8",
+        "B) 1 2 4 5 7",
+        "C) 1 2 3 4 5 6 7",
+        "D) 3 6"
+      ],
+      "correct_answer": "B",
+      "explanation": "`continue` joriy qadamni tashlab, keyingisiga oʻtadi: 3 va 6 chop etilmaydi."
+    },
+    {
+      "id": 94,
+      "uid": "E-1-094",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.4.c5",
+        "4.4.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsoni = 0\nfor n in range(1, 11):\n    if n % 2 == 0:\n        continue\n    if n > 7:\n        break\n    soni += 1\nprint(soni)\n```",
+      "code": "soni = 0\nfor n in range(1, 11):\n    if n % 2 == 0:\n        continue\n    if n > 7:\n        break\n    soni += 1\nprint(soni)",
+      "options": [
+        "A) 7",
+        "B) 3",
+        "C) 5",
+        "D) 4"
+      ],
+      "correct_answer": "D",
+      "explanation": "Toq sonlar: 1, 3, 5, 7 hisoblanadi (4 ta); n = 9 da `n > 7` rost — `break`. Juft sonlar `continue` bilan tashlanadi."
+    },
+    {
+      "id": 95,
+      "uid": "E-1-095",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.4.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nismlar = [\"Ali\", \"Vali\", \"Gani\"]\nqidir = \"Vali\"\nfor ism in ismlar:\n    if ism == qidir:\n        print(\"Topildi\")\n        break\nelse:\n    print(\"Topilmadi\")\n```",
+      "code": "ismlar = [\"Ali\", \"Vali\", \"Gani\"]\nqidir = \"Vali\"\nfor ism in ismlar:\n    if ism == qidir:\n        print(\"Topildi\")\n        break\nelse:\n    print(\"Topilmadi\")",
+      "options": [
+        "A) Topildi Topilmadi",
+        "B) Topildi",
+        "C) Vali",
+        "D) Topilmadi"
+      ],
+      "correct_answer": "B",
+      "explanation": "«Vali» topilganda `break` ishlaydi — `else` bloki bajarilmaydi: Topildi."
+    },
+    {
+      "id": 96,
+      "uid": "E-1-096",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.4.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nismlar = [\"Ali\", \"Vali\", \"Gani\"]\nqidir = \"Soli\"\nfor ism in ismlar:\n    if ism == qidir:\n        print(\"Topildi\")\n        break\nelse:\n    print(\"Topilmadi\")\n```",
+      "code": "ismlar = [\"Ali\", \"Vali\", \"Gani\"]\nqidir = \"Soli\"\nfor ism in ismlar:\n    if ism == qidir:\n        print(\"Topildi\")\n        break\nelse:\n    print(\"Topilmadi\")",
+      "options": [
+        "A) Topildi",
+        "B) Topilmadi",
+        "C) Soli",
+        "D) Topildi Topilmadi"
+      ],
+      "correct_answer": "B",
+      "explanation": "Sikl `break` siz tugadi, shuning uchun `for…else` ning `else` bloki bajariladi: Topilmadi."
+    },
+    {
+      "id": 97,
+      "uid": "E-1-097",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c7"
+      ],
+      "question": "`for … else` konstruksiyasida `else` bloki sikl `break` bilan toʻxtatilmagan holatdagina bajariladi.",
+      "correct_answer": "True",
+      "explanation": "`break` boʻlsa `else` oʻtkazib yuboriladi; sikl oxirigacha tugasa — `else` ishlaydi."
+    },
+    {
+      "id": 98,
+      "uid": "E-1-098",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.4.c6"
+      ],
+      "question": "`continue` buyrugʻi sikldan butunlay chiqib ketadi.",
+      "correct_answer": "False",
+      "explanation": "`continue` faqat joriy qadamni tashlab, keyingisiga oʻtadi; sikldan chiqish uchun `break` ishlatiladi."
+    },
+    {
+      "id": 99,
+      "uid": "E-1-099",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c7",
+        "4.4.c8"
+      ],
+      "question": "Tub son tekshiruvidagi `for … else` da `else` qachon bajariladi?",
+      "options": [
+        "A) Hech bir boʻluvchi topilmaganda (`break` ishlamaganda)",
+        "B) Sikl boshlanishidan oldin",
+        "C) Birinchi boʻluvchi topilganda",
+        "D) Har bir qadamda"
+      ],
+      "correct_answer": "A",
+      "explanation": "Boʻluvchi topilsa `break` ishlaydi va `else` oʻtkazib yuboriladi; topilmasa son tub."
+    },
+    {
+      "id": 100,
+      "uid": "E-1-100",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.4.c8"
+      ],
+      "question": "Foydalanuvchi `15` kiritdi. Dastur nima chiqaradi?\n\n```python\nn = int(input())\nfor d in range(2, int(n ** 0.5) + 1):\n    if n % d == 0:\n        print(n, \"- murakkab son, boluvchisi\", d)\n        break\nelse:\n    print(n, \"- tub son\")\n```",
+      "code": "n = int(input())\nfor d in range(2, int(n ** 0.5) + 1):\n    if n % d == 0:\n        print(n, \"- murakkab son, boluvchisi\", d)\n        break\nelse:\n    print(n, \"- tub son\")",
+      "correct_answer": "15 - murakkab son, boluvchisi 3",
+      "explanation": "15 uchun d = 2 (qoldiq 1), d = 3 (qoldiq 0) — `break` va xabar. Tub son xabari chiqmaydi.",
+      "stdin": "15"
+    },
+    {
+      "id": 101,
+      "uid": "E-1-101",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c1"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nfor i in 5:\n    print(i)\n```",
+      "code": "for i in 5:\n    print(i)",
+      "options": [
+        "A) TypeError xatosi chiqadi",
+        "B) Ekranga `0 1 2 3 4` chiqadi",
+        "C) SyntaxError xatosi chiqadi",
+        "D) ValueError xatosi chiqadi"
+      ],
+      "correct_answer": "A",
+      "explanation": "`for` faqat iterable obyekt (roʻyxat, satr, range …) ustida ishlaydi; butun son iterable emas."
+    },
+    {
+      "id": 102,
+      "uid": "E-1-102",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.4.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\np = 1\nfor i in range(1, 6):\n    p *= i\nprint(p)\n```",
+      "code": "p = 1\nfor i in range(1, 6):\n    p *= i\nprint(p)",
+      "options": [
+        "A) 720",
+        "B) 120",
+        "C) 24",
+        "D) 15"
+      ],
+      "correct_answer": "B",
+      "explanation": "1 · 2 · 3 · 4 · 5 = 120 (faktorial). `p` dastlab 1 — 0 boʻlsa hamma narsa 0 boʻlib qolardi."
+    },
+    {
+      "id": 103,
+      "uid": "E-1-103",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.4.c5"
+      ],
+      "question": "Boʻsh joyga qaysi buyruq kerak (5 dan kattasini koʻrganda sikldan chiqish)?\n\n```python\nfor n in [3, 8, 5]:\n    if n > 5:\n        ____\n    print(n)\n```",
+      "code": "for n in [3, 8, 5]:\n    if n > 5:\n        ____\n    print(n)",
+      "correct_answer": "break",
+      "explanation": "`break` — sikldan toʻliq chiqish: faqat 3 chop etiladi."
+    },
+    {
+      "id": 104,
+      "uid": "E-1-104",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.4.c6"
+      ],
+      "question": "Boʻsh joyga qaysi buyruq kerak (4 dan kattalarni tashlab ketish uchun)?\n\n```python\nfor n in [3, 8, 5, 2]:\n    if n > 4:\n        ____\n    print(n)\n```",
+      "code": "for n in [3, 8, 5, 2]:\n    if n > 4:\n        ____\n    print(n)",
+      "correct_answer": "continue",
+      "explanation": "`continue` 8 va 5 uchun `print` ni oʻtkazib yuboradi, sikl esa davom etadi."
+    },
+    {
+      "id": 105,
+      "uid": "E-1-105",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c7"
+      ],
+      "question": "Boʻsh joyga qaysi kalit soʻz kerak (hech kim topilmasa xabar chiqarish uchun)?\n\n```python\nfor ism in [\"Ali\", \"Vali\"]:\n    if ism == \"Soli\":\n        print(\"Topildi\")\n        break\n____:\n    print(\"Topilmadi\")\n```",
+      "code": "for ism in [\"Ali\", \"Vali\"]:\n    if ism == \"Soli\":\n        print(\"Topildi\")\n        break\n____:\n    print(\"Topilmadi\")",
+      "correct_answer": "else",
+      "explanation": "`for` ga tegishli `else` — sikl `break` siz tugaganda ishlaydi."
+    },
+    {
+      "id": 106,
+      "uid": "E-1-106",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c3",
+        "4.4.c10"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i in range(1, 6):\n    print(i * i, end=\" \")\n```",
+      "code": "for i in range(1, 6):\n    print(i * i, end=\" \")",
+      "options": [
+        "A) 1 2 3 4 5",
+        "B) 1 8 27 64 125",
+        "C) 1 4 9 16 25",
+        "D) 1 4 9 16 25 36"
+      ],
+      "correct_answer": "C",
+      "explanation": "Kvadratlar: 1, 4, 9, 16, 25 — bir qatorda, boʻsh joy bilan ajratilgan."
+    },
+    {
+      "id": 107,
+      "uid": "E-1-107",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.4.c2",
+        "4.4.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsoni = 0\nfor h in \"mirae academy\":\n    if h in \"aeiou\":\n        soni += 1\nprint(soni)\n```",
+      "code": "soni = 0\nfor h in \"mirae academy\":\n    if h in \"aeiou\":\n        soni += 1\nprint(soni)",
+      "options": [
+        "A) 6",
+        "B) 5",
+        "C) 7",
+        "D) 13"
+      ],
+      "correct_answer": "A",
+      "explanation": "Unli harflar: i, a, e (mirae) va a, a, e (academy) — jami 6. `in` belgi satrda borligini tekshiradi."
+    },
+    {
+      "id": 108,
+      "uid": "E-1-108",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c1"
+      ],
+      "question": "`sonlar = [3, 8, 5, 12]` boʻlsin. Qaysi qiymatlar uchun `if x > 4:` bloki bajariladi (`for x in sonlar:` siklida)?",
+      "options": [
+        "A) `3`",
+        "B) `12`",
+        "C) `5`",
+        "D) `8`"
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "4 dan kattalar: 8, 5, 12. Uchlik (3) shartni qanoatlantirmaydi."
+    },
+    {
+      "id": 109,
+      "uid": "E-1-109",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsonlar = [14, 3, 27, 9]\nkatta = sonlar[0]\nfor n in sonlar:\n    if n > katta:\n        katta = n\nprint(\"Eng katta:\", katta)\n```",
+      "code": "sonlar = [14, 3, 27, 9]\nkatta = sonlar[0]\nfor n in sonlar:\n    if n > katta:\n        katta = n\nprint(\"Eng katta:\", katta)",
+      "correct_answer": "Eng katta: 27",
+      "explanation": "Eng katta qiymat qidirish andozasi: `katta` dastlab birinchi element, har safar kattasi topilsa yangilanadi: 27."
+    },
+    {
+      "id": 110,
+      "uid": "E-1-110",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.4.c2"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nteskari = \"\"\nfor h in \"salom\":\n    teskari = h + teskari\nprint(teskari)\n```",
+      "code": "teskari = \"\"\nfor h in \"salom\":\n    teskari = h + teskari\nprint(teskari)",
+      "options": [
+        "A) salom",
+        "B) olams",
+        "C) mola",
+        "D) molas"
+      ],
+      "correct_answer": "D",
+      "explanation": "Har bir yangi belgi satrning **boshiga** qoʻshiladi, shuning uchun satr teskari tartibda yigʻiladi."
+    },
+    {
+      "id": 111,
+      "uid": "E-1-111",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nismlar = [\"Ali\", \"Vali\"]\nfor ism in ismlar:\n    if ism == \"Soli\":\n        print(\"Topildi\")\n        break\nelse:\n    print(\"Hech kim yoq\")\n```",
+      "code": "ismlar = [\"Ali\", \"Vali\"]\nfor ism in ismlar:\n    if ism == \"Soli\":\n        print(\"Topildi\")\n        break\nelse:\n    print(\"Hech kim yoq\")",
+      "options": [
+        "A) Hech kim yoq",
+        "B) Soli",
+        "C) Topildi",
+        "D) Topildi Hech kim yoq"
+      ],
+      "correct_answer": "A",
+      "explanation": "Roʻyxatda «Soli» yoʻq — `break` ishlamadi, `else` bajariladi: Hech kim yoq."
+    },
+    {
+      "id": 112,
+      "uid": "E-1-112",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c4",
+        "4.4.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\njami = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        jami += i\nprint(jami)\n```",
+      "code": "jami = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        jami += i\nprint(jami)",
+      "options": [
+        "A) 25",
+        "B) 30",
+        "C) 15",
+        "D) 55"
+      ],
+      "correct_answer": "B",
+      "explanation": "Juft sonlar yigʻindisi: 2 + 4 + 6 + 8 + 10 = 30."
+    },
+    {
+      "id": 113,
+      "uid": "E-1-113",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.4.c7"
+      ],
+      "question": "`ismlar = [\"Ali\", \"Vali\"]` roʻyxatida `qidir` ni izlaydigan `for … else` kodi bor. `qidir` ning qaysi qiymatlarida **Topilmadi** chiqadi?",
+      "options": [
+        "A) `\"Gani\"`",
+        "B) `\"Soli\"`",
+        "C) `\"Ali\"`",
+        "D) `\"Vali\"`"
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "`break` ishlamasa (ism roʻyxatda yoʻq) — `else` bloki bajariladi va «Topilmadi» chiqadi."
+    },
+    {
+      "id": 114,
+      "uid": "E-1-114",
+      "part": 1,
+      "topic": "for sikli va for…else",
+      "topic_number": "4.4",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.4.c6"
+      ],
+      "question": "`for n in range(1, 8):` siklida `if n % 3 == 0: continue` yozilgan. `continue` qaysi `n` larda ishga tushadi?",
+      "options": [
+        "A) `6`",
+        "B) `3`",
+        "C) `4`",
+        "D) `7`"
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "3 ga qoldiqsiz boʻlinadigan sonlar: 3 va 6 (8 ga yetmaydi)."
+    },
+    {
+      "id": 115,
+      "uid": "E-2-115",
+      "part": 2,
+      "topic": "Bitli operatorlar",
+      "topic_number": "3.6",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.6.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(6 & 3, 6 | 3, 6 ^ 3)\n```",
+      "code": "print(6 & 3, 6 | 3, 6 ^ 3)",
+      "options": [
+        "A) 9 18 5",
+        "B) 2 7 5",
+        "C) 7 2 5",
+        "D) 2 5 7"
+      ],
+      "correct_answer": "B",
+      "explanation": "6 = 110₂, 3 = 011₂. VA → 010₂ = 2; YOKI → 111₂ = 7; XOR → 101₂ = 5."
+    },
+    {
+      "id": 116,
+      "uid": "E-2-116",
+      "part": 2,
+      "topic": "Bitli operatorlar",
+      "topic_number": "3.6",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "3.6.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(bin(10))\n```",
+      "code": "print(bin(10))",
+      "options": [
+        "A) 1010",
+        "B) 0x1010",
+        "C) 10",
+        "D) 0b1010"
+      ],
+      "correct_answer": "D",
+      "explanation": "`bin()` ikkilik koʻrinishni satr qilib qaytaradi va oldiga `0b` qoʻshadi: 10 = 1010₂."
+    },
+    {
+      "id": 117,
+      "uid": "E-2-117",
+      "part": 2,
+      "topic": "Bitli operatorlar",
+      "topic_number": "3.6",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.6.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(1 << 4, 64 >> 3)\n```",
+      "code": "print(1 << 4, 64 >> 3)",
+      "options": [
+        "A) 16 32",
+        "B) 16 8",
+        "C) 4 192",
+        "D) 14 61"
+      ],
+      "correct_answer": "B",
+      "explanation": "`1 << 4` = 1 · 2⁴ = 16; `64 >> 3` = 64 // 2³ = 8."
+    },
+    {
+      "id": 118,
+      "uid": "E-2-118",
+      "part": 2,
+      "topic": "Bitli operatorlar",
+      "topic_number": "3.6",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.6.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 9\nif n & 1:\n    print(\"toq\")\nelse:\n    print(\"juft\")\n```",
+      "code": "n = 9\nif n & 1:\n    print(\"toq\")\nelse:\n    print(\"juft\")",
+      "options": [
+        "A) 1",
+        "B) toq juft",
+        "C) juft",
+        "D) toq"
+      ],
+      "correct_answer": "D",
+      "explanation": "Eng kichik bit 1 boʻlsa — son toq: 9 = 1001₂, `9 & 1` = 1."
+    },
+    {
+      "id": 119,
+      "uid": "E-2-119",
+      "part": 2,
+      "topic": "Ternar operator",
+      "topic_number": "3.7",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "3.7.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nyosh = 15\nprint(\"katta\" if yosh >= 18 else \"yosh\")\n```",
+      "code": "yosh = 15\nprint(\"katta\" if yosh >= 18 else \"yosh\")",
+      "options": [
+        "A) 15",
+        "B) katta",
+        "C) yosh",
+        "D) True"
+      ],
+      "correct_answer": "C",
+      "explanation": "`A if shart else B`: shart yolgʻon (15 >= 18), shuning uchun `else` dagi qiymat olinadi."
+    },
+    {
+      "id": 120,
+      "uid": "E-2-120",
+      "part": 2,
+      "topic": "Ternar operator",
+      "topic_number": "3.7",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.7.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\na, b = 15, 22\nprint(a if a > b else b)\n```",
+      "code": "a, b = 15, 22\nprint(a if a > b else b)",
+      "options": [
+        "A) 22",
+        "B) True",
+        "C) 15",
+        "D) 7"
+      ],
+      "correct_answer": "A",
+      "explanation": "Ternar ifoda ikki sondan kattasini tanlaydi: 15 > 22 yolgʻon → `b`."
+    },
+    {
+      "id": 121,
+      "uid": "E-2-121",
+      "part": 2,
+      "topic": "Ternar operator",
+      "topic_number": "3.7",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "concepts": [
+        "3.7.r"
+      ],
+      "question": "Boʻsh joyga qaysi kalit soʻz yoziladi (mutlaq qiymat)?\n\n```python\nx = -9\nprint(x if x >= 0 ____ -x)\n```",
+      "code": "x = -9\nprint(x if x >= 0 ____ -x)",
+      "correct_answer": "else",
+      "explanation": "Ternar ifodada `else` qismi majburiy: `A if shart else B`."
+    },
+    {
+      "id": 122,
+      "uid": "E-2-122",
+      "part": 2,
+      "topic": "Operatorlar ustuvorligi",
+      "topic_number": "3.8",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.8.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(2 + 3 * 4 ** 2)\n```",
+      "code": "print(2 + 3 * 4 ** 2)",
+      "options": [
+        "A) 100",
+        "B) 80",
+        "C) 20",
+        "D) 50"
+      ],
+      "correct_answer": "D",
+      "explanation": "Avval `**` (4² = 16), soʻng `*` (3 · 16 = 48), oxirida `+` (2 + 48 = 50)."
+    },
+    {
+      "id": 123,
+      "uid": "E-2-123",
+      "part": 2,
+      "topic": "Operatorlar ustuvorligi",
+      "topic_number": "3.8",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.8.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(-3 ** 2, (-3) ** 2)\n```",
+      "code": "print(-3 ** 2, (-3) ** 2)",
+      "options": [
+        "A) 9 -9",
+        "B) -9 9",
+        "C) 9 9",
+        "D) -9 -9"
+      ],
+      "correct_answer": "B",
+      "explanation": "`-3 ** 2` — bu −(3 ** 2) = −9; qavs bilan (−3) ** 2 = 9."
+    },
+    {
+      "id": 124,
+      "uid": "E-2-124",
+      "part": 2,
+      "topic": "Operatorlar ustuvorligi",
+      "topic_number": "3.8",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "3.8.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\na, b = 4, 6\nprint(a + b / 2, (a + b) / 2)\n```",
+      "code": "a, b = 4, 6\nprint(a + b / 2, (a + b) / 2)",
+      "options": [
+        "A) 5.0 7.0",
+        "B) 7.0 5.0",
+        "C) 7.0 7.0",
+        "D) 5.0 5.0"
+      ],
+      "correct_answer": "B",
+      "explanation": "Boʻlish qoʻshishdan oldin bajariladi: 4 + 3.0 = 7.0. Qavs ichidagi esa avval: 10 / 2 = 5.0."
+    },
+    {
+      "id": 125,
+      "uid": "E-2-125",
+      "part": 2,
+      "topic": "Zanjirli taqqoslash",
+      "topic_number": "3.9",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "3.9.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 5\nprint(1 < x < 10, 10 < x < 20)\n```",
+      "code": "x = 5\nprint(1 < x < 10, 10 < x < 20)",
+      "options": [
+        "A) True False",
+        "B) True True",
+        "C) False True",
+        "D) False False"
+      ],
+      "correct_answer": "A",
+      "explanation": "`1 < x < 10` = `1 < x and x < 10` — rost; `10 < x < 20` — yolgʻon."
+    },
+    {
+      "id": 126,
+      "uid": "E-2-126",
+      "part": 2,
+      "topic": "Zanjirli taqqoslash",
+      "topic_number": "3.9",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.9.r"
+      ],
+      "question": "`x = 7` boʻlsa, qaysi zanjirli taqqoslashlar **True** beradi?",
+      "options": [
+        "A) `10 > x > 8`",
+        "B) `7 < x < 10`",
+        "C) `5 < x <= 7`",
+        "D) `0 <= x < 8`"
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "explanation": "5 < 7 <= 7 rost; 7 < 7 yolgʻon; 0 <= 7 < 8 rost; 7 > 8 yolgʻon."
+    },
+    {
+      "id": 127,
+      "uid": "E-2-127",
+      "part": 2,
+      "topic": "Zanjirli taqqoslash",
+      "topic_number": "3.9",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "3.9.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\na = b = c = 3\nprint(a == b == c, a < b < c)\n```",
+      "code": "a = b = c = 3\nprint(a == b == c, a < b < c)",
+      "correct_answer": "True False",
+      "explanation": "`a == b == c` — uchalasi teng (True); `a < b < c` — 3 < 3 yolgʻon."
+    },
+    {
+      "id": 128,
+      "uid": "E-2-128",
+      "part": 2,
+      "topic": "Qisqa tutashuv (short-circuit)",
+      "topic_number": "3.10",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.10.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 0\nprint(x != 0 and 10 / x > 1)\n```",
+      "code": "x = 0\nprint(x != 0 and 10 / x > 1)",
+      "options": [
+        "A) True",
+        "B) None",
+        "C) False",
+        "D) 0"
+      ],
+      "correct_answer": "C",
+      "explanation": "`x != 0` yolgʻon — `and` natijasi aniq, `10 / x` hisoblanmaydi, shuning uchun nolga boʻlish xatosi yoʻq."
+    },
+    {
+      "id": 129,
+      "uid": "E-2-129",
+      "part": 2,
+      "topic": "Qisqa tutashuv (short-circuit)",
+      "topic_number": "3.10",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "3.10.r"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(0 or 5, \"\" or \"Mehmon\", 3 and 7)\n```",
+      "code": "print(0 or 5, \"\" or \"Mehmon\", 3 and 7)",
+      "options": [
+        "A) True True True",
+        "B) 5 Mehmon 3",
+        "C) 5 Mehmon 7",
+        "D) 0 \"\" 3"
+      ],
+      "correct_answer": "C",
+      "explanation": "`or` birinchi rost qiymatni, `and` esa (hammasi rost boʻlsa) oxirgisini qaytaradi: 5, Mehmon, 7."
+    },
+    {
+      "id": 130,
+      "uid": "E-2-130",
+      "part": 2,
+      "topic": "Qisqa tutashuv (short-circuit)",
+      "topic_number": "3.10",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "3.10.r"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nx = 0\nprint(10 / x > 1 and x != 0)\n```",
+      "code": "x = 0\nprint(10 / x > 1 and x != 0)",
+      "options": [
+        "A) ZeroDivisionError xatosi chiqadi",
+        "B) Ekranga `False` chiqadi",
+        "C) Ekranga `True` chiqadi",
+        "D) TypeError xatosi chiqadi"
+      ],
+      "correct_answer": "A",
+      "explanation": "Shartlar chapdan oʻngga hisoblanadi: avval `10 / x` bajariladi va xato beradi. Tartib teskari boʻlganida xato boʻlmasdi."
+    },
+    {
+      "id": 131,
+      "uid": "E-2-131",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "easy",
+      "concepts": [
+        "4.5.c1",
+        "4.5.c2"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i in range(1, 3):\n    for j in range(1, 4):\n        print(i * j, end=\" \")\n    print()\n```",
+      "code": "for i in range(1, 3):\n    for j in range(1, 4):\n        print(i * j, end=\" \")\n    print()",
+      "correct_answer": "1 2 3\n2 4 6",
+      "explanation": "Tashqi sikl 2 marta, har safar ichki sikl 3 marta ishlaydi. Ichki sikl tugagach `print()` yangi qatorga oʻtadi."
+    },
+    {
+      "id": 132,
+      "uid": "E-2-132",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.5.c1",
+        "4.5.c8"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsoni = 0\nfor i in range(4):\n    for j in range(5):\n        soni += 1\nprint(soni)\n```",
+      "code": "soni = 0\nfor i in range(4):\n    for j in range(5):\n        soni += 1\nprint(soni)",
+      "options": [
+        "A) 4",
+        "B) 20",
+        "C) 9",
+        "D) 25"
+      ],
+      "correct_answer": "B",
+      "explanation": "Ichki sikl tashqi siklning har qadamida toʻliq ishlaydi: 4 × 5 = 20."
+    },
+    {
+      "id": 133,
+      "uid": "E-2-133",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 5\nfor i in range(1, n + 1):\n    for j in range(i):\n        print(\"*\", end=\"\")\n    print()\n```",
+      "code": "n = 5\nfor i in range(1, n + 1):\n    for j in range(i):\n        print(\"*\", end=\"\")\n    print()",
+      "correct_answer": "*\n**\n***\n****\n*****",
+      "explanation": "i-qatorda i ta yulduzcha: 1, 2, 3, 4, 5 — oʻsib boruvchi uchburchak."
+    },
+    {
+      "id": 134,
+      "uid": "E-2-134",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i in range(1, 4):\n    for j in range(1, 4):\n        print(j, end=\"\")\n    print()\n```",
+      "code": "for i in range(1, 4):\n    for j in range(1, 4):\n        print(j, end=\"\")\n    print()",
+      "correct_answer": "123\n123\n123",
+      "explanation": "Ichki sikl har safar boshidan 1, 2, 3 ni chop etadi — uch qator bir xil."
+    },
+    {
+      "id": 135,
+      "uid": "E-2-135",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.5.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nismlar = [\"Ali\", \"Vali\", \"Gani\", \"Soli\"]\nfor i in range(len(ismlar)):\n    for j in range(i + 1, len(ismlar)):\n        print(ismlar[i], \"-\", ismlar[j])\n```",
+      "code": "ismlar = [\"Ali\", \"Vali\", \"Gani\", \"Soli\"]\nfor i in range(len(ismlar)):\n    for j in range(i + 1, len(ismlar)):\n        print(ismlar[i], \"-\", ismlar[j])",
+      "correct_answer": "Ali - Vali\nAli - Gani\nAli - Soli\nVali - Gani\nVali - Soli\nGani - Soli",
+      "explanation": "Barcha juftliklar (har biri bir marta): 3 + 2 + 1 = 6 ta."
+    },
+    {
+      "id": 136,
+      "uid": "E-2-136",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.5.c4",
+        "4.5.c8"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsoni = 0\nfor i in range(5):\n    for j in range(i + 1, 5):\n        soni += 1\nprint(soni)\n```",
+      "code": "soni = 0\nfor i in range(5):\n    for j in range(i + 1, 5):\n        soni += 1\nprint(soni)",
+      "options": [
+        "A) 20",
+        "B) 25",
+        "C) 10",
+        "D) 15"
+      ],
+      "correct_answer": "C",
+      "explanation": "Juftliklar soni: 4 + 3 + 2 + 1 + 0 = 10 (har bir juftlik bir marta)."
+    },
+    {
+      "id": 137,
+      "uid": "E-2-137",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.5.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor a in range(1, 4):\n    for b in range(1, 4):\n        if b == 2:\n            break\n        print(a, b)\n```",
+      "code": "for a in range(1, 4):\n    for b in range(1, 4):\n        if b == 2:\n            break\n        print(a, b)",
+      "correct_answer": "1 1\n2 1\n3 1",
+      "explanation": "`break` faqat **ichki** sikldan chiqaradi. Har bir `a` uchun ichki sikl `b = 2` da toʻxtaydi — tashqi sikl davom etadi."
+    },
+    {
+      "id": 138,
+      "uid": "E-2-138",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.5.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ntopildi = False\nfor a in range(1, 10):\n    for b in range(1, 10):\n        if a * b == 12 and a < b:\n            print(a, b)\n            topildi = True\n            break\n    if topildi:\n        break\n```",
+      "code": "topildi = False\nfor a in range(1, 10):\n    for b in range(1, 10):\n        if a * b == 12 and a < b:\n            print(a, b)\n            topildi = True\n            break\n    if topildi:\n        break",
+      "correct_answer": "2 6",
+      "explanation": "Ichki `break` faqat ichki sikldan chiqaradi; bayroq (`topildi`) tashqi sikldan ham chiqish uchun ishlatiladi. Birinchi juftlik: a = 2, b = 6."
+    },
+    {
+      "id": 139,
+      "uid": "E-2-139",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c5"
+      ],
+      "question": "Ichma-ich sikllarda `break` buyrugʻi ikkala sikldan ham birdaniga chiqaradi.",
+      "correct_answer": "False",
+      "explanation": "`break` faqat eng ichki siklni toʻxtatadi; ikkalasidan chiqish uchun bayroq oʻzgaruvchisi ishlatiladi."
+    },
+    {
+      "id": 140,
+      "uid": "E-2-140",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.5.c6"
+      ],
+      "question": "Tashqi sikl 1000 marta, ichki sikl 1000 marta ishlasa, ichki blok jami 1 000 000 marta bajariladi.",
+      "correct_answer": "True",
+      "explanation": "Qadamlar soni koʻpaytiriladi: 1000 × 1000. Shuning uchun ichma-ich sikllar tez «ogʻirlashadi»."
+    },
+    {
+      "id": 141,
+      "uid": "E-2-141",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c6",
+        "4.5.c8"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsoni = 0\nfor i in range(30):\n    for j in range(40):\n        soni += 1\nprint(soni)\n```",
+      "code": "soni = 0\nfor i in range(30):\n    for j in range(40):\n        soni += 1\nprint(soni)",
+      "options": [
+        "A) 30",
+        "B) 120",
+        "C) 1200",
+        "D) 70"
+      ],
+      "correct_answer": "C",
+      "explanation": "30 × 40 = 1200 ta qadam — 30 + 40 emas, koʻpaytma."
+    },
+    {
+      "id": 142,
+      "uid": "E-2-142",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nqator = \"\"\nfor j in range(1, 5):\n    qator += f\"{j:3}\"\nprint(len(qator))\n```",
+      "code": "qator = \"\"\nfor j in range(1, 5):\n    qator += f\"{j:3}\"\nprint(len(qator))",
+      "options": [
+        "A) 7",
+        "B) 3",
+        "C) 4",
+        "D) 12"
+      ],
+      "correct_answer": "D",
+      "explanation": "`{j:3}` — har bir son 3 belgilik joyga yoziladi (chapdan boʻsh joy bilan). 4 son × 3 = 12 belgi."
+    },
+    {
+      "id": 143,
+      "uid": "E-2-143",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i in range(1, 4):\n    for j in range(i):\n        print(\"#\", end=\"\")\n    print()\n```",
+      "code": "for i in range(1, 4):\n    for j in range(i):\n        print(\"#\", end=\"\")\n    print()",
+      "correct_answer": "#\n##\n###",
+      "explanation": "Ichki siklning qadamlar soni `i` ga teng: 1, 2, 3 ta belgi."
+    },
+    {
+      "id": 144,
+      "uid": "E-2-144",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.5.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i in range(1, 4):\n    for j in range(1, 4):\n        if i == j:\n            continue\n        print(i, j, end=\"; \")\n```",
+      "code": "for i in range(1, 4):\n    for j in range(1, 4):\n        if i == j:\n            continue\n        print(i, j, end=\"; \")",
+      "correct_answer": "1 2; 1 3; 2 1; 2 3; 3 1; 3 2;",
+      "explanation": "`continue` i va j teng boʻlganda ichki sikl qadamini tashlaydi: (1,1), (2,2), (3,3) chop etilmaydi."
+    },
+    {
+      "id": 145,
+      "uid": "E-2-145",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c1"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nfor i in range(2):\n    for j in range(2):\n    print(i, j)\n```",
+      "code": "for i in range(2):\n    for j in range(2):\n    print(i, j)",
+      "options": [
+        "A) SyntaxError xatosi chiqadi",
+        "B) NameError xatosi chiqadi",
+        "C) Ekranga `0 0` chiqadi",
+        "D) IndentationError xatosi chiqadi"
+      ],
+      "correct_answer": "D",
+      "explanation": "Ichki sikl tanasi ichki `for` dan yana bir daraja oʻngda boʻlishi shart."
+    },
+    {
+      "id": 146,
+      "uid": "E-2-146",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c3"
+      ],
+      "question": "Uchburchak chizish uchun boʻsh joyga nima yoziladi?\n\n```python\nfor i in range(1, 4):\n    for j in ____:\n        print(\"*\", end=\"\")\n    print()\n```",
+      "code": "for i in range(1, 4):\n    for j in ____:\n        print(\"*\", end=\"\")\n    print()",
+      "correct_answer": "range(i)",
+      "explanation": "i-qatorda i ta yulduzcha chiqishi kerak: ichki sikl `range(i)` marta aylanadi."
+    },
+    {
+      "id": 147,
+      "uid": "E-2-147",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.5.c2"
+      ],
+      "question": "Har bir qatordan keyin yangi qatorga oʻtish uchun boʻsh joyga nima yoziladi?\n\n```python\nfor i in range(2):\n    for j in range(3):\n        print(i * 3 + j + 1, end=\"\")\n    ____\n```",
+      "code": "for i in range(2):\n    for j in range(3):\n        print(i * 3 + j + 1, end=\"\")\n    ____",
+      "correct_answer": "print()",
+      "explanation": "Bitta `print()` yangi qatorga oʻtkazadi. U ichki sikldan keyin, lekin tashqi sikl ichida turadi."
+    },
+    {
+      "id": 148,
+      "uid": "E-2-148",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.5.c1",
+        "4.5.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\njami = 0\nfor i in range(1, 4):\n    for j in range(1, 4):\n        if i < j:\n            jami += i * j\nprint(jami)\n```",
+      "code": "jami = 0\nfor i in range(1, 4):\n    for j in range(1, 4):\n        if i < j:\n            jami += i * j\nprint(jami)",
+      "correct_answer": "11",
+      "explanation": "Faqat i < j juftliklar: (1,2) → 2, (1,3) → 3, (2,3) → 6. Yigʻindi 11."
+    },
+    {
+      "id": 149,
+      "uid": "E-2-149",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.5.c1"
+      ],
+      "question": "Ichki sikl tashqi siklning **har bir** qadamida qanday ishlaydi?",
+      "options": [
+        "A) Faqat birinchi qadamda ishlaydi",
+        "B) Boshidan oxirigacha toʻliq bir marta bajariladi",
+        "C) Ishlamaydi",
+        "D) Faqat oxirgi qadamda ishlaydi"
+      ],
+      "correct_answer": "B",
+      "explanation": "Ichki sikl har safar yangidan boshlanadi va toʻliq tugaguncha ishlaydi."
+    },
+    {
+      "id": 150,
+      "uid": "E-2-150",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c2"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i in range(1, 4):\n    qator = \"\"\n    for j in range(1, 4):\n        qator += str(i * j) + \" \"\n    print(qator)\n```",
+      "code": "for i in range(1, 4):\n    qator = \"\"\n    for j in range(1, 4):\n        qator += str(i * j) + \" \"\n    print(qator)",
+      "correct_answer": "1 2 3\n2 4 6\n3 6 9",
+      "explanation": "Har bir qatorda i · 1, i · 2, i · 3 qiymatlari satrga yigʻiladi va chop etiladi — koʻpaytirish jadvali."
+    },
+    {
+      "id": 151,
+      "uid": "E-2-151",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i in range(2):\n    for j in range(2):\n        print(i + j, end=\"\")\n```",
+      "code": "for i in range(2):\n    for j in range(2):\n        print(i + j, end=\"\")",
+      "options": [
+        "A) 0112",
+        "B) 0101",
+        "C) 0123",
+        "D) 0011"
+      ],
+      "correct_answer": "A",
+      "explanation": "Juftliklar (i, j): (0,0), (0,1), (1,0), (1,1) → yigʻindilar 0, 1, 1, 2."
+    },
+    {
+      "id": 152,
+      "uid": "E-2-152",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c1",
+        "4.5.c8"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i in range(3):\n    for j in range(2):\n        print(i, j)\n```",
+      "code": "for i in range(3):\n    for j in range(2):\n        print(i, j)",
+      "correct_answer": "0 0\n0 1\n1 0\n1 1\n2 0\n2 1",
+      "explanation": "Tashqi sikl 3 marta, har birida ichki sikl 2 marta: jami 6 qator."
+    },
+    {
+      "id": 153,
+      "uid": "E-2-153",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c1",
+        "4.5.c8"
+      ],
+      "question": "Tashqi sikl `range(a)`, ichki sikl `range(b)`. `(a, b)` ning qaysi juftliklarida ichki blok jami **12** marta bajariladi?",
+      "options": [
+        "A) `(2, 6)`",
+        "B) `(12, 1)`",
+        "C) `(3, 4)`",
+        "D) `(5, 3)`"
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Qadamlar soni koʻpaytma: 3·4, 2·6 va 12·1 — hammasi 12. 5·3 = 15."
+    },
+    {
+      "id": 154,
+      "uid": "E-2-154",
+      "part": 2,
+      "topic": "Ichma-ich sikllar",
+      "topic_number": "4.5",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.5.c1"
+      ],
+      "question": "Tashqi sikl `range(3)`, ichki sikl ham `range(3)` boʻlsa, ichki blok jami 6 marta bajariladi.",
+      "correct_answer": "False",
+      "explanation": "3 × 3 = 9 marta. Qadamlar soni qoʻshilmaydi, koʻpaytiriladi."
+    },
+    {
+      "id": 155,
+      "uid": "E-2-155",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.6.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 1\nwhile n <= 4:\n    print(n, end=\" \")\n    n += 1\n```",
+      "code": "n = 1\nwhile n <= 4:\n    print(n, end=\" \")\n    n += 1",
+      "options": [
+        "A) 1 2 3 4 5",
+        "B) 1 2 3 4",
+        "C) 0 1 2 3",
+        "D) 4"
+      ],
+      "correct_answer": "B",
+      "explanation": "Shart `n <= 4` har aylanishdan oldin tekshiriladi; `n` har safar 1 ga oshadi — 1, 2, 3, 4."
+    },
+    {
+      "id": 156,
+      "uid": "E-2-156",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.6.c1",
+        "4.6.c9"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\njami = 0\nn = 1\nwhile n <= 5:\n    jami += n\n    n += 1\nprint(jami)\n```",
+      "code": "jami = 0\nn = 1\nwhile n <= 5:\n    jami += n\n    n += 1\nprint(jami)",
+      "options": [
+        "A) 15",
+        "B) 6",
+        "C) 5",
+        "D) 10"
+      ],
+      "correct_answer": "A",
+      "explanation": "1 + 2 + 3 + 4 + 5 = 15."
+    },
+    {
+      "id": 157,
+      "uid": "E-2-157",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c8"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 10\nwhile x < 5:\n    print(x)\n    x += 1\nprint(\"Tugadi\")\n```",
+      "code": "x = 10\nwhile x < 5:\n    print(x)\n    x += 1\nprint(\"Tugadi\")",
+      "options": [
+        "A) 10 Tugadi",
+        "B) 10 11 12 Tugadi",
+        "C) Hech narsa chiqmaydi",
+        "D) Tugadi"
+      ],
+      "correct_answer": "D",
+      "explanation": "Shart dastlabdanoq yolgʻon — sikl tanasi bir marta ham bajarilmaydi: Tugadi."
+    },
+    {
+      "id": 158,
+      "uid": "E-2-158",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c2"
+      ],
+      "question": "Quyidagi kodning asosiy muammosi nima?\n\n```python\nn = 1\nwhile n <= 5:\n    print(n)\n```",
+      "code": "n = 1\nwhile n <= 5:\n    print(n)",
+      "options": [
+        "A) `print` ni chekinishsiz yozish kerak",
+        "B) `while` dan keyin ikki nuqta yetishmaydi",
+        "C) `n` ni 0 dan boshlash kerak",
+        "D) `n` oʻzgarmaydi, shart doim rost — sikl hech qachon tugamaydi"
+      ],
+      "correct_answer": "D",
+      "explanation": "Sikl ichida shartga taʼsir qiluvchi oʻzgarish (`n += 1`) yoʻq — cheksiz sikl."
+    },
+    {
+      "id": 159,
+      "uid": "E-2-159",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 48035\nyigindi = 0\nwhile n > 0:\n    yigindi += n % 10\n    n //= 10\nprint(\"Yigindi:\", yigindi)\n```",
+      "code": "n = 48035\nyigindi = 0\nwhile n > 0:\n    yigindi += n % 10\n    n //= 10\nprint(\"Yigindi:\", yigindi)",
+      "correct_answer": "Yigindi: 20",
+      "explanation": "Raqamlar: 5, 3, 0, 8, 4 — yigʻindi 20. `n % 10` oxirgi raqamni oladi, `n //= 10` uni tashlab yuboradi."
+    },
+    {
+      "id": 160,
+      "uid": "E-2-160",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.6.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsoni = 0\nn = 2026\nwhile n > 0:\n    n //= 10\n    soni += 1\nprint(soni)\n```",
+      "code": "soni = 0\nn = 2026\nwhile n > 0:\n    n //= 10\n    soni += 1\nprint(soni)",
+      "options": [
+        "A) 2026",
+        "B) 2",
+        "C) 4",
+        "D) 3"
+      ],
+      "correct_answer": "C",
+      "explanation": "Har aylanishda bitta raqam tashlanadi: 2026 → 202 → 20 → 2 → 0 — 4 marta. Bu sonning raqamlar soni."
+    },
+    {
+      "id": 161,
+      "uid": "E-2-161",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.6.c4"
+      ],
+      "question": "Foydalanuvchi ketma-ket `1111`, `2222`, `4321` kiritdi. Dastur nima chiqaradi?\n\n```python\nurinish = 0\nwhile True:\n    pin = input()\n    urinish += 1\n    if pin == \"4321\":\n        break\nprint(\"Urinishlar:\", urinish)\n```",
+      "code": "urinish = 0\nwhile True:\n    pin = input()\n    urinish += 1\n    if pin == \"4321\":\n        break\nprint(\"Urinishlar:\", urinish)",
+      "correct_answer": "Urinishlar: 3",
+      "explanation": "Toʻgʻri PIN uchinchi urinishda kiritildi; `break` sikldan chiqardi.",
+      "stdin": "1111\n2222\n4321"
+    },
+    {
+      "id": 162,
+      "uid": "E-2-162",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.6.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 3\nwhile n > 0:\n    print(n, end=\" \")\n    n -= 1\nelse:\n    print(\"Tamom\")\n```",
+      "code": "n = 3\nwhile n > 0:\n    print(n, end=\" \")\n    n -= 1\nelse:\n    print(\"Tamom\")",
+      "options": [
+        "A) 3 2 1",
+        "B) 3 2 1 0 Tamom",
+        "C) Tamom",
+        "D) 3 2 1 Tamom"
+      ],
+      "correct_answer": "D",
+      "explanation": "`while … else`: sikl `break` siz tugagani uchun `else` bloki ishlaydi."
+    },
+    {
+      "id": 163,
+      "uid": "E-2-163",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.6.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 5\nwhile n > 0:\n    if n == 3:\n        break\n    n -= 1\nelse:\n    print(\"Tugadi\")\nprint(\"n =\", n)\n```",
+      "code": "n = 5\nwhile n > 0:\n    if n == 3:\n        break\n    n -= 1\nelse:\n    print(\"Tugadi\")\nprint(\"n =\", n)",
+      "options": [
+        "A) n = 3",
+        "B) n = 0",
+        "C) Tugadi n = 3",
+        "D) Tugadi"
+      ],
+      "correct_answer": "A",
+      "explanation": "`n` 3 ga yetganda `break` ishladi, shuning uchun `else` bajarilmaydi. Faqat oxirgi `print` ishlaydi: n = 3."
+    },
+    {
+      "id": 164,
+      "uid": "E-2-164",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsumma = 100\nyil = 0\nwhile summa < 200:\n    summa *= 1.5\n    yil += 1\nprint(yil)\n```",
+      "code": "summa = 100\nyil = 0\nwhile summa < 200:\n    summa *= 1.5\n    yil += 1\nprint(yil)",
+      "options": [
+        "A) 2",
+        "B) 3",
+        "C) 4",
+        "D) 1"
+      ],
+      "correct_answer": "A",
+      "explanation": "100 → 150 → 225: ikki aylanishdan keyin summa 200 dan oshadi."
+    },
+    {
+      "id": 165,
+      "uid": "E-2-165",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.6.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 5\nqadam = 0\nwhile n != 1:\n    n = n // 2 if n % 2 == 0 else 3 * n + 1\n    qadam += 1\nprint(\"Qadamlar:\", qadam)\n```",
+      "code": "n = 5\nqadam = 0\nwhile n != 1:\n    n = n // 2 if n % 2 == 0 else 3 * n + 1\n    qadam += 1\nprint(\"Qadamlar:\", qadam)",
+      "options": [
+        "A) Qadamlar: 4",
+        "B) Qadamlar: 6",
+        "C) Qadamlar: 5",
+        "D) Qadamlar: 8"
+      ],
+      "correct_answer": "C",
+      "explanation": "5 → 16 → 8 → 4 → 2 → 1: 5 qadam (juft boʻlsa 2 ga boʻlinadi, toq boʻlsa 3n + 1 hisoblanadi)."
+    },
+    {
+      "id": 166,
+      "uid": "E-2-166",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 1203\nteskari = 0\nwhile n > 0:\n    teskari = teskari * 10 + n % 10\n    n //= 10\nprint(teskari)\n```",
+      "code": "n = 1203\nteskari = 0\nwhile n > 0:\n    teskari = teskari * 10 + n % 10\n    n //= 10\nprint(teskari)",
+      "options": [
+        "A) 3012",
+        "B) 321",
+        "C) 1203",
+        "D) 3021"
+      ],
+      "correct_answer": "D",
+      "explanation": "Raqamlar oxiridan boshlab yigʻiladi: 3 → 30 + 0 = 30 → 300 + 2 = 302 → 3020 + 1 = 3021."
+    },
+    {
+      "id": 167,
+      "uid": "E-2-167",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.6.c4"
+      ],
+      "question": "`while True:` — ataylab yozilgan cheksiz sikl boʻlib, undan `break` yordamida chiqiladi.",
+      "correct_answer": "True",
+      "explanation": "Menyular va serverlarda keng qoʻllaniladi: chiqish sharti sikl oʻrtasida tekshiriladi."
+    },
+    {
+      "id": 168,
+      "uid": "E-2-168",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c8"
+      ],
+      "question": "`while` sikli tanasi kamida bir marta albatta bajariladi.",
+      "correct_answer": "False",
+      "explanation": "Shart sikl boshlanishidan oldin tekshiriladi; dastlab yolgʻon boʻlsa, tana bir marta ham ishlamaydi."
+    },
+    {
+      "id": 169,
+      "uid": "E-2-169",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.6.c1",
+        "4.6.c2"
+      ],
+      "question": "Boʻsh joyga qaysi operator yoziladi (sanash 3, 2, 1 boʻlishi uchun)?\n\n```python\nn = 3\nwhile n > 0:\n    print(n)\n    n ____ 1\n```",
+      "code": "n = 3\nwhile n > 0:\n    print(n)\n    n ____ 1",
+      "correct_answer": "-=",
+      "explanation": "`n -= 1` har aylanishda `n` ni 1 ga kamaytiradi — sikl tugaydi."
+    },
+    {
+      "id": 170,
+      "uid": "E-2-170",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c4"
+      ],
+      "question": "Foydalanuvchi ketma-ket `a` va `q` kiritdi. Boʻsh joyga qaysi buyruq yoziladi (`q` kiritilganda sikldan chiqish uchun)?\n\n```python\nwhile True:\n    s = input()\n    if s == \"q\":\n        ____\n    print(\"Kiritildi:\", s)\n```",
+      "code": "while True:\n    s = input()\n    if s == \"q\":\n        ____\n    print(\"Kiritildi:\", s)",
+      "correct_answer": "break",
+      "stdin": "a\nq",
+      "explanation": "`break` sikldan chiqadi: faqat `a` uchun xabar chiqadi, `q` uchun esa chiqmaydi."
+    },
+    {
+      "id": 171,
+      "uid": "E-2-171",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c3"
+      ],
+      "question": "Boʻsh joyga qaysi operator yoziladi (oxirgi raqamni tashlab yuborish uchun)?\n\n```python\nn = 729\nwhile n > 0:\n    print(n % 10)\n    n ____ 10\n```",
+      "code": "n = 729\nwhile n > 0:\n    print(n % 10)\n    n ____ 10",
+      "correct_answer": "//=",
+      "explanation": "`n //= 10` — butun boʻlish: 729 → 72 → 7 → 0. Raqamlar oxiridan boshlab chiqadi."
+    },
+    {
+      "id": 172,
+      "uid": "E-2-172",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.6.c1"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nx = 0\nwhile x < 3\n    x += 1\n```",
+      "code": "x = 0\nwhile x < 3\n    x += 1",
+      "options": [
+        "A) Hech narsa chiqmaydi",
+        "B) IndentationError xatosi chiqadi",
+        "C) NameError xatosi chiqadi",
+        "D) SyntaxError xatosi chiqadi"
+      ],
+      "correct_answer": "D",
+      "explanation": "`while` qatori ham ikki nuqta bilan tugashi shart."
+    },
+    {
+      "id": 173,
+      "uid": "E-2-173",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.6.c9"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\na, b = 48, 18\nwhile b != 0:\n    a, b = b, a % b\nprint(a)\n```",
+      "code": "a, b = 48, 18\nwhile b != 0:\n    a, b = b, a % b\nprint(a)",
+      "options": [
+        "A) 30",
+        "B) 12",
+        "C) 18",
+        "D) 6"
+      ],
+      "correct_answer": "D",
+      "explanation": "Evklid algoritmi: (48, 18) → (18, 12) → (12, 6) → (6, 0). Javob — EKUB: 6."
+    },
+    {
+      "id": 174,
+      "uid": "E-2-174",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ni = 0\nwhile i < 10:\n    i += 3\nprint(i)\n```",
+      "code": "i = 0\nwhile i < 10:\n    i += 3\nprint(i)",
+      "options": [
+        "A) 9",
+        "B) 12",
+        "C) 15",
+        "D) 10"
+      ],
+      "correct_answer": "B",
+      "explanation": "i: 0 → 3 → 6 → 9 → 12. 12 < 10 yolgʻon — sikl tugaydi, i = 12."
+    },
+    {
+      "id": 175,
+      "uid": "E-2-175",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c4",
+        "4.6.c9"
+      ],
+      "question": "Foydalanuvchi `5`, `3`, `0` kiritdi. Dastur nima chiqaradi?\n\n```python\njami = 0\nwhile True:\n    n = int(input())\n    if n == 0:\n        break\n    jami += n\nprint(jami)\n```",
+      "code": "jami = 0\nwhile True:\n    n = int(input())\n    if n == 0:\n        break\n    jami += n\nprint(jami)",
+      "correct_answer": "8",
+      "explanation": "5 + 3 = 8; nol kiritilganda sikl tugaydi (nol yigʻindiga qoʻshilmaydi).",
+      "stdin": "5\n3\n0"
+    },
+    {
+      "id": 176,
+      "uid": "E-2-176",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.6.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ni = 0\nwhile i < 6:\n    i += 1\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")\n```",
+      "code": "i = 0\nwhile i < 6:\n    i += 1\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")",
+      "options": [
+        "A) 1 3 5 7",
+        "B) 2 4 6",
+        "C) 1 3 5",
+        "D) 1 2 3 4 5 6"
+      ],
+      "correct_answer": "C",
+      "explanation": "`continue` juft qiymatlarda chop etishni tashlaydi: 1, 3, 5. (`i += 1` `continue` dan oldin turgani uchun sikl tugaydi.)"
+    },
+    {
+      "id": 177,
+      "uid": "E-2-177",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.6.c1"
+      ],
+      "question": "`while n > 0: n -= 3` sikli `n` ning qaysi boshlangʻich qiymatlarida aynan **3** marta aylanadi?",
+      "options": [
+        "A) `10`",
+        "B) `7`",
+        "C) `9`",
+        "D) `6`"
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "explanation": "7 → 4 → 1 → −2 (3 aylanish); 9 → 6 → 3 → 0 (3 aylanish); 6 → 3 → 0 (2 aylanish); 10 → 7 → 4 → 1 → −2 (4 aylanish)."
+    },
+    {
+      "id": 178,
+      "uid": "E-2-178",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.6.c4"
+      ],
+      "question": "Quyidagi sikl `while True: s = input(); if s.isdigit(): break`. Qaysi kiritishda sikl **toʻxtaydi**?",
+      "options": [
+        "A) `\"42\"`",
+        "B) `\"x1\"`",
+        "C) `\"abc\"`",
+        "D) `\"7\"`"
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "`isdigit()` faqat raqamlardan iborat satr uchun True beradi: «42» va «7»."
+    },
+    {
+      "id": 179,
+      "uid": "E-2-179",
+      "part": 2,
+      "topic": "while sikli va cheksiz sikllar",
+      "topic_number": "4.6",
+      "type": "true_false",
+      "difficulty": "hard",
+      "concepts": [
+        "4.6.c2"
+      ],
+      "question": "`n = 7` boʻlib, `while n != 0: n -= 2` yozilsa, sikl hech qachon tugamaydi.",
+      "correct_answer": "True",
+      "explanation": "n: 7, 5, 3, 1, −1, −3 … — 0 ga hech qachon teng boʻlmaydi. `!=` oʻrniga `>` ishlatish xavfsizroq."
+    },
+    {
+      "id": 180,
+      "uid": "E-2-180",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "easy",
+      "concepts": [
+        "4.7.c2"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnarx = {\"non\": 4000, \"sut\": 12000}\nfor k in narx:\n    print(k)\n```",
+      "code": "narx = {\"non\": 4000, \"sut\": 12000}\nfor k in narx:\n    print(k)",
+      "correct_answer": "non\nsut",
+      "explanation": "Lugʻat boʻylab aylanganda **kalitlar** chiqadi (qiymatlar emas)."
+    },
+    {
+      "id": 181,
+      "uid": "E-2-181",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.7.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsonlar = [4, 8, 15]\nprint(sum(sonlar), min(sonlar), max(sonlar))\n```",
+      "code": "sonlar = [4, 8, 15]\nprint(sum(sonlar), min(sonlar), max(sonlar))",
+      "options": [
+        "A) 27 4 15",
+        "B) 27 15 4",
+        "C) 4 8 15",
+        "D) 15 4 8"
+      ],
+      "correct_answer": "A",
+      "explanation": "`sum` — yigʻindi (27), `min` — eng kichigi (4), `max` — eng kattasi (15)."
+    },
+    {
+      "id": 182,
+      "uid": "E-2-182",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i, ism in enumerate([\"Ali\", \"Vali\"], start=1):\n    print(i, ism)\n```",
+      "code": "for i, ism in enumerate([\"Ali\", \"Vali\"], start=1):\n    print(i, ism)",
+      "correct_answer": "1 Ali\n2 Vali",
+      "explanation": "`enumerate(..., start=1)` raqamlashni 1 dan boshlaydi: (1, Ali), (2, Vali)."
+    },
+    {
+      "id": 183,
+      "uid": "E-2-183",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "easy",
+      "concepts": [
+        "4.7.c3",
+        "4.7.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor i, h in enumerate(\"abc\"):\n    print(i, h)\n```",
+      "code": "for i, h in enumerate(\"abc\"):\n    print(i, h)",
+      "correct_answer": "0 a\n1 b\n2 c",
+      "explanation": "`start` berilmasa, indekslar 0 dan boshlanadi."
+    },
+    {
+      "id": 184,
+      "uid": "E-2-184",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.7.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor a, b in zip([1, 2, 3], [\"x\", \"y\"]):\n    print(a, b)\n```",
+      "code": "for a, b in zip([1, 2, 3], [\"x\", \"y\"]):\n    print(a, b)",
+      "correct_answer": "1 x\n2 y",
+      "explanation": "`zip` eng qisqa ketma-ketlik tugagach toʻxtaydi — uchinchi element (3) ishlatilmaydi."
+    },
+    {
+      "id": 185,
+      "uid": "E-2-185",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nismlar = [\"Ali\", \"Vali\", \"Gani\"]\nballar = [90, 75, 82]\nfor ism, ball in zip(ismlar, ballar):\n    print(f\"{ism}: {ball}\")\n```",
+      "code": "ismlar = [\"Ali\", \"Vali\", \"Gani\"]\nballar = [90, 75, 82]\nfor ism, ball in zip(ismlar, ballar):\n    print(f\"{ism}: {ball}\")",
+      "correct_answer": "Ali: 90\nVali: 75\nGani: 82",
+      "explanation": "`zip` ikkala roʻyxatni parallel aylantiradi: birinchi roʻyxatdagi ism ikkinchisidagi ball bilan juftlanadi."
+    },
+    {
+      "id": 186,
+      "uid": "E-2-186",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "easy",
+      "concepts": [
+        "4.7.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor x in reversed([1, 2, 3]):\n    print(x, end=\" \")\n```",
+      "code": "for x in reversed([1, 2, 3]):\n    print(x, end=\" \")",
+      "correct_answer": "3 2 1",
+      "explanation": "`reversed` elementlarni teskari tartibda beradi."
+    },
+    {
+      "id": 187,
+      "uid": "E-2-187",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.7.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ns = [5, 1, 4]\nt = sorted(s)\nprint(s, t)\n```",
+      "code": "s = [5, 1, 4]\nt = sorted(s)\nprint(s, t)",
+      "options": [
+        "A) [1, 4, 5] [5, 1, 4]",
+        "B) [5, 1, 4] [5, 1, 4]",
+        "C) [5, 1, 4] [1, 4, 5]",
+        "D) [1, 4, 5] [1, 4, 5]"
+      ],
+      "correct_answer": "C",
+      "explanation": "`sorted()` yangi tartiblangan roʻyxat qaytaradi, asl roʻyxat oʻzgarmaydi."
+    },
+    {
+      "id": 188,
+      "uid": "E-2-188",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nit = iter([10, 20, 30])\nprint(next(it))\nprint(next(it))\n```",
+      "code": "it = iter([10, 20, 30])\nprint(next(it))\nprint(next(it))",
+      "correct_answer": "10\n20",
+      "explanation": "`iter()` iterator beradi, `next()` har chaqirilganda keyingi elementni qaytaradi."
+    },
+    {
+      "id": 189,
+      "uid": "E-2-189",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c7"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nit = iter([1, 2])\nnext(it)\nnext(it)\nnext(it)\n```",
+      "code": "it = iter([1, 2])\nnext(it)\nnext(it)\nnext(it)",
+      "options": [
+        "A) StopIteration xatosi chiqadi",
+        "B) Ekranga `None` chiqadi",
+        "C) ValueError xatosi chiqadi",
+        "D) IndexError xatosi chiqadi"
+      ],
+      "correct_answer": "A",
+      "explanation": "Elementlar tugagach `next()` StopIteration xatosini beradi (`for` sikli buni ichkarida oʻzi boshqaradi)."
+    },
+    {
+      "id": 190,
+      "uid": "E-2-190",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c8"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nprint(sum(5))\n```",
+      "code": "print(sum(5))",
+      "options": [
+        "A) Ekranga `0` chiqadi",
+        "B) Ekranga `5` chiqadi",
+        "C) ValueError xatosi chiqadi",
+        "D) TypeError xatosi chiqadi"
+      ],
+      "correct_answer": "D",
+      "explanation": "`sum` iterable talab qiladi; butun son iterable emas — TypeError."
+    },
+    {
+      "id": 191,
+      "uid": "E-2-191",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.7.c2"
+      ],
+      "question": "`for` sikli lugʻat ustida aylanganda kalitlarni beradi.",
+      "correct_answer": "True",
+      "explanation": "Lugʻat iterable: aylanganda har bir kalit birma-bir chiqadi."
+    },
+    {
+      "id": 192,
+      "uid": "E-2-192",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.7.c1"
+      ],
+      "question": "Satr iterable emas, shuning uchun uni `for` bilan aylantirib boʻlmaydi.",
+      "correct_answer": "False",
+      "explanation": "Satr — iterable: har bir belgi birma-bir beriladi."
+    },
+    {
+      "id": 193,
+      "uid": "E-2-193",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c1",
+        "4.7.c8"
+      ],
+      "question": "Quyidagilardan qaysilari iterable (ular ustida `for` ishlaydi)?",
+      "options": [
+        "A) `3.5`",
+        "B) `\"salom\"`",
+        "C) `42`",
+        "D) `(1, 2)`"
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "Satr va kortej iterable; butun va kasr sonlar emas."
+    },
+    {
+      "id": 194,
+      "uid": "E-2-194",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsonlar = [4, 8, 15]\nprint(any(x > 10 for x in sonlar), all(x > 10 for x in sonlar))\n```",
+      "code": "sonlar = [4, 8, 15]\nprint(any(x > 10 for x in sonlar), all(x > 10 for x in sonlar))",
+      "options": [
+        "A) True False",
+        "B) False False",
+        "C) True True",
+        "D) False True"
+      ],
+      "correct_answer": "A",
+      "explanation": "`any` — kamida bittasi rost (15 > 10), `all` — hammasi rost boʻlishi kerak (4 > 10 yolgʻon)."
+    },
+    {
+      "id": 195,
+      "uid": "E-2-195",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c6",
+        "4.7.c1"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(list(\"abc\"), len(list(range(4))))\n```",
+      "code": "print(list(\"abc\"), len(list(range(4))))",
+      "correct_answer": "['a', 'b', 'c'] 4",
+      "explanation": "`list()` iterable dan roʻyxat yasaydi: satrdan belgilar roʻyxati, `range(4)` dan 4 ta element."
+    },
+    {
+      "id": 196,
+      "uid": "E-2-196",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.7.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsonlar = [5, 12, 7, 20]\nfor i, n in enumerate(sonlar):\n    if n > 10:\n        print(i, n)\n```",
+      "code": "sonlar = [5, 12, 7, 20]\nfor i, n in enumerate(sonlar):\n    if n > 10:\n        print(i, n)",
+      "correct_answer": "1 12\n3 20",
+      "explanation": "`enumerate` indeks va elementni birga beradi: 12 — 1-indeksda, 20 — 3-indeksda."
+    },
+    {
+      "id": 197,
+      "uid": "E-2-197",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.7.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnarx = [100, 200, 300]\nsoni = [2, 1, 3]\njami = 0\nfor n, s in zip(narx, soni):\n    jami += n * s\nprint(jami)\n```",
+      "code": "narx = [100, 200, 300]\nsoni = [2, 1, 3]\njami = 0\nfor n, s in zip(narx, soni):\n    jami += n * s\nprint(jami)",
+      "correct_answer": "1300",
+      "explanation": "100·2 + 200·1 + 300·3 = 200 + 200 + 900 = 1300."
+    },
+    {
+      "id": 198,
+      "uid": "E-2-198",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.7.c3"
+      ],
+      "question": "Boʻsh joyga qaysi funksiya yoziladi (indeks va belgi birga olinsin)?\n\n```python\nfor i, h in ____(\"ab\"):\n    print(i, h)\n```",
+      "code": "for i, h in ____(\"ab\"):\n    print(i, h)",
+      "correct_answer": "enumerate",
+      "explanation": "`enumerate` har bir elementga indeks qoʻshib beradi."
+    },
+    {
+      "id": 199,
+      "uid": "E-2-199",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c4"
+      ],
+      "question": "Boʻsh joyga qaysi funksiya yoziladi (ikkita roʻyxat parallel aylansin)?\n\n```python\nfor a, b in ____([1, 2], [3, 4]):\n    print(a + b)\n```",
+      "code": "for a, b in ____([1, 2], [3, 4]):\n    print(a + b)",
+      "correct_answer": "zip",
+      "explanation": "`zip` ikkala ketma-ketlikdan bittadan element olib juftlaydi: 1 + 3 va 2 + 4."
+    },
+    {
+      "id": 200,
+      "uid": "E-2-200",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "concepts": [
+        "4.7.c7"
+      ],
+      "question": "Boʻsh joyga qaysi funksiya yoziladi (iteratordan keyingi elementni olish)?\n\n```python\nit = iter([7, 8])\nprint(____(it))\n```",
+      "code": "it = iter([7, 8])\nprint(____(it))",
+      "correct_answer": "next",
+      "explanation": "`next(iterator)` keyingi elementni qaytaradi."
+    },
+    {
+      "id": 201,
+      "uid": "E-2-201",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.7.c3"
+      ],
+      "question": "`enumerate()` funksiyasi nima uchun kerak?",
+      "options": [
+        "A) Element bilan birga uning tartib raqamini (indeksini) olish uchun",
+        "B) Elementlarni tartiblash uchun",
+        "C) Elementlarni teskari aylantirish uchun",
+        "D) Ikkita roʻyxatni birlashtirish uchun"
+      ],
+      "correct_answer": "A",
+      "explanation": "`enumerate` — «indeks, element» juftliklarini beradi; tartiblash `sorted`, parallel aylanish `zip`, teskari — `reversed` vazifasi."
+    },
+    {
+      "id": 202,
+      "uid": "E-2-202",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor x in reversed(sorted([5, 1, 4])):\n    print(x, end=\" \")\n```",
+      "code": "for x in reversed(sorted([5, 1, 4])):\n    print(x, end=\" \")",
+      "options": [
+        "A) 1 4 5",
+        "B) 5 4 1",
+        "C) 5 1 4",
+        "D) 4 1 5"
+      ],
+      "correct_answer": "B",
+      "explanation": "`sorted` → [1, 4, 5], `reversed` uni teskari aylanadi: 5, 4, 1."
+    },
+    {
+      "id": 203,
+      "uid": "E-2-203",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c6",
+        "4.7.c8"
+      ],
+      "question": "Qaysi chaqiruvlar **xatosiz** ishlaydi?",
+      "options": [
+        "A) `min([4, 2])`",
+        "B) `sum([1, 2])`",
+        "C) `sum(5)`",
+        "D) `len(7)`"
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "`sum` va `min` iterable (roʻyxat) qabul qiladi; `sum(5)` va `len(7)` — TypeError (son iterable emas)."
+    },
+    {
+      "id": 204,
+      "uid": "E-2-204",
+      "part": 2,
+      "topic": "Iterable obyektlar",
+      "topic_number": "4.7",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.7.c4"
+      ],
+      "question": "`zip` ikkita ketma-ketlikdan uzunrogʻining barcha elementlarini beradi.",
+      "correct_answer": "False",
+      "explanation": "`zip` eng qisqa ketma-ketlik tugagach toʻxtaydi."
+    },
+    {
+      "id": 205,
+      "uid": "E-2-205",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.8.c1",
+        "4.8.c10"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(list(range(4)))\n```",
+      "code": "print(list(range(4)))",
+      "options": [
+        "A) [1, 2, 3]",
+        "B) [1, 2, 3, 4]",
+        "C) [0, 1, 2, 3, 4]",
+        "D) [0, 1, 2, 3]"
+      ],
+      "correct_answer": "D",
+      "explanation": "`range(4)` — 0, 1, 2, 3 (4 kirmaydi)."
+    },
+    {
+      "id": 206,
+      "uid": "E-2-206",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.8.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(list(range(3, 12, 3)))\n```",
+      "code": "print(list(range(3, 12, 3)))",
+      "options": [
+        "A) [3, 5, 7, 9, 11]",
+        "B) [3, 6, 9]",
+        "C) [3, 6, 9, 12]",
+        "D) [6, 9, 12]"
+      ],
+      "correct_answer": "B",
+      "explanation": "3 dan boshlab 3 qadam bilan, 12 kirmaydi: 3, 6, 9."
+    },
+    {
+      "id": 207,
+      "uid": "E-2-207",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(list(range(10, 0, -3)))\n```",
+      "code": "print(list(range(10, 0, -3)))",
+      "options": [
+        "A) [10, 7, 4, 1, 0]",
+        "B) [10, 7, 4, 1]",
+        "C) [10, 7, 4]",
+        "D) [9, 6, 3]"
+      ],
+      "correct_answer": "B",
+      "explanation": "Manfiy qadam — teskari sanash: 10, 7, 4, 1. Keyingi qiymat −2 oxirgi chegaradan (0) oʻtib ketadi, shuning uchun toʻxtaydi."
+    },
+    {
+      "id": 208,
+      "uid": "E-2-208",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c5"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(list(range(5, 2)))\n```",
+      "code": "print(list(range(5, 2)))",
+      "options": [
+        "A) [2, 3, 4]",
+        "B) []",
+        "C) [5, 4, 3, 2]",
+        "D) [5, 4, 3]"
+      ],
+      "correct_answer": "B",
+      "explanation": "Boshi oxiridan katta boʻlsa va qadam musbat boʻlsa, ketma-ketlik boʻsh: []."
+    },
+    {
+      "id": 209,
+      "uid": "E-2-209",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c3",
+        "4.8.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(len(range(1, 20, 4)))\n```",
+      "code": "print(len(range(1, 20, 4)))",
+      "options": [
+        "A) 19",
+        "B) 4",
+        "C) 6",
+        "D) 5"
+      ],
+      "correct_answer": "D",
+      "explanation": "1, 5, 9, 13, 17 — jami 5 ta element (21 chegaradan oshadi)."
+    },
+    {
+      "id": 210,
+      "uid": "E-2-210",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.8.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor soat in range(8, 21, 4):\n    print(soat, end=\" \")\n```",
+      "code": "for soat in range(8, 21, 4):\n    print(soat, end=\" \")",
+      "options": [
+        "A) 8 12 16 20 24",
+        "B) 8 12 16 20",
+        "C) 8 10 12 14 16 18 20",
+        "D) 8 12 16"
+      ],
+      "correct_answer": "B",
+      "explanation": "8 dan 4 qadam bilan: 8, 12, 16, 20 (21 gacha, 21 kirmaydi)."
+    },
+    {
+      "id": 211,
+      "uid": "E-2-211",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.8.c6"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nn = 5\njami = 0\nfor i in range(1, n + 1):\n    jami += i\nprint(jami)\n```",
+      "code": "n = 5\njami = 0\nfor i in range(1, n + 1):\n    jami += i\nprint(jami)",
+      "options": [
+        "A) 10",
+        "B) 5",
+        "C) 6",
+        "D) 15"
+      ],
+      "correct_answer": "D",
+      "explanation": "1 dan n gacha (n ham kiradi) uchun `range(1, n + 1)` yoziladi: 1 + 2 + 3 + 4 + 5 = 15."
+    },
+    {
+      "id": 212,
+      "uid": "E-2-212",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.8.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nr = range(0, 1000, 5)\nprint(len(r), r[3], 25 in r, 26 in r)\n```",
+      "code": "r = range(0, 1000, 5)\nprint(len(r), r[3], 25 in r, 26 in r)",
+      "correct_answer": "200 15 True False",
+      "explanation": "`range` — dangasa obyekt: uzunligi (200), indeks boʻyicha element (r[3] = 15) va aʼzolik tekshiruvi xotirada roʻyxat yaratmasdan ishlaydi."
+    },
+    {
+      "id": 213,
+      "uid": "E-2-213",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.8.c1",
+        "4.8.c2"
+      ],
+      "question": "`range(1, 10)` ketma-ketligining oxirgi soni nechchi?",
+      "options": [
+        "A) 1",
+        "B) 9",
+        "C) 10",
+        "D) 11"
+      ],
+      "correct_answer": "B",
+      "explanation": "Oxirgi qiymat (10) hech qachon kirmaydi — oxirgi son 9."
+    },
+    {
+      "id": 214,
+      "uid": "E-2-214",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c9"
+      ],
+      "question": "Quyidagi kod ishga tushirilsa nima boʻladi?\n\n```python\nn = 5 / 2\nfor i in range(n):\n    print(i)\n```",
+      "code": "n = 5 / 2\nfor i in range(n):\n    print(i)",
+      "options": [
+        "A) TypeError xatosi chiqadi",
+        "B) Ekranga `0 1 2` chiqadi",
+        "C) SyntaxError xatosi chiqadi",
+        "D) ValueError xatosi chiqadi"
+      ],
+      "correct_answer": "A",
+      "explanation": "`/` kasr son (2.5) beradi, `range` esa faqat butun sonlar bilan ishlaydi."
+    },
+    {
+      "id": 215,
+      "uid": "E-2-215",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.8.c8",
+        "4.8.c4"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nranglar = [\"qizil\", \"yashil\", \"sariq\"]\nfor i in range(len(ranglar) - 1, -1, -1):\n    print(ranglar[i])\n```",
+      "code": "ranglar = [\"qizil\", \"yashil\", \"sariq\"]\nfor i in range(len(ranglar) - 1, -1, -1):\n    print(ranglar[i])",
+      "correct_answer": "sariq\nyashil\nqizil",
+      "explanation": "Indekslar 2, 1, 0 (oxirgi qiymat −1 kirmaydi) — elementlar teskari tartibda chiqadi."
+    },
+    {
+      "id": 216,
+      "uid": "E-2-216",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c4"
+      ],
+      "question": "Boʻsh joyga qaysi qadam kerak (10 dan 2 gacha juft sonlar kamayib borsin)?\n\n```python\nfor i in range(10, 0, ____):\n    print(i)\n```",
+      "code": "for i in range(10, 0, ____):\n    print(i)",
+      "correct_answer": "-2",
+      "explanation": "Manfiy qadam teskari sanaydi: 10, 8, 6, 4, 2. Oxirgi qiymat (0) kirmaydi."
+    },
+    {
+      "id": 217,
+      "uid": "E-2-217",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c6"
+      ],
+      "question": "Boʻsh joyga nima yoziladi (1 dan 4 gacha, 4 ham kirsin)?\n\n```python\nn = 4\nfor i in range(1, ____):\n    print(i)\n```",
+      "code": "n = 4\nfor i in range(1, ____):\n    print(i)",
+      "correct_answer": "n + 1",
+      "explanation": "Oxirgi qiymat kirmagani uchun `n + 1` yoziladi."
+    },
+    {
+      "id": 218,
+      "uid": "E-2-218",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "concepts": [
+        "4.8.c2",
+        "4.8.c3"
+      ],
+      "question": "Boʻsh joyga qaysi boshlangʻich son kerak ([1, 4, 7] chiqishi uchun)?\n\n```python\nprint(list(range(____, 10, 3)))\n```",
+      "code": "print(list(range(____, 10, 3)))",
+      "correct_answer": "1",
+      "explanation": "1 dan 3 qadam bilan: 1, 4, 7 (10 kirmaydi)."
+    },
+    {
+      "id": 219,
+      "uid": "E-2-219",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c3"
+      ],
+      "question": "Qaysi `range` ifodalari **1, 3, 5, 7, 9** ketma-ketligini beradi?",
+      "options": [
+        "A) `range(1, 10, 2)`",
+        "B) `range(1, 9, 2)`",
+        "C) `range(1, 11, 2)`",
+        "D) `range(9)`"
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "range(1, 10, 2) va range(1, 11, 2) ikkalasi ham 9 gacha boradi; range(1, 9, 2) esa 7 da toʻxtaydi."
+    },
+    {
+      "id": 220,
+      "uid": "E-2-220",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.8.c4"
+      ],
+      "question": "Qaysi ifoda **5, 4, 3, 2, 1** ketma-ketligini beradi?",
+      "options": [
+        "A) `range(5, 0, -1)`",
+        "B) `range(5, 0)`",
+        "C) `range(5, 1, -1)`",
+        "D) `range(1, 6, -1)`"
+      ],
+      "correct_answer": "A",
+      "explanation": "Teskari sanash uchun qadam manfiy boʻlishi, oxirgi chegara esa 1 dan kichik (masalan, 0) boʻlishi kerak — shunda 1 ham kiradi."
+    },
+    {
+      "id": 221,
+      "uid": "E-2-221",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "concepts": [
+        "4.8.c6",
+        "4.8.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(sum(range(1, 101)))\n```",
+      "code": "print(sum(range(1, 101)))",
+      "options": [
+        "A) 100",
+        "B) 5151",
+        "C) 5050",
+        "D) 5000"
+      ],
+      "correct_answer": "C",
+      "explanation": "1 dan 100 gacha sonlar yigʻindisi: 5050."
+    },
+    {
+      "id": 222,
+      "uid": "E-2-222",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "true_false",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c7"
+      ],
+      "question": "`range(1_000_000)` million ta sonni xotirada roʻyxat qilib saqlaydi.",
+      "correct_answer": "False",
+      "explanation": "`range` dangasa: faqat boshi, oxiri va qadamni eslab qoladi — xotirani deyarli band qilmaydi."
+    },
+    {
+      "id": 223,
+      "uid": "E-2-223",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "output",
+      "difficulty": "hard",
+      "concepts": [
+        "4.8.c4",
+        "4.8.c7"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nr = range(10, 0, -2)\nprint(list(r), len(r), 4 in r)\n```",
+      "code": "r = range(10, 0, -2)\nprint(list(r), len(r), 4 in r)",
+      "correct_answer": "[10, 8, 6, 4, 2] 5 True",
+      "explanation": "10, 8, 6, 4, 2 — jami 5 ta; 4 shu ketma-ketlikda bor."
+    },
+    {
+      "id": 224,
+      "uid": "E-2-224",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(list(range(-3, 3, 2)))\n```",
+      "code": "print(list(range(-3, 3, 2)))",
+      "options": [
+        "A) [-3, -2, -1, 0, 1, 2]",
+        "B) [-3, -1, 1]",
+        "C) [-1, 1]",
+        "D) [-3, -1, 1, 3]"
+      ],
+      "correct_answer": "B",
+      "explanation": "−3 dan 2 qadam bilan: −3, −1, 1 (3 kirmaydi)."
+    },
+    {
+      "id": 225,
+      "uid": "E-2-225",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c3"
+      ],
+      "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\na1, d, n = 2, 5, 4\nfor x in range(a1, a1 + d * n, d):\n    print(x, end=\" \")\n```",
+      "code": "a1, d, n = 2, 5, 4\nfor x in range(a1, a1 + d * n, d):\n    print(x, end=\" \")",
+      "options": [
+        "A) 2 7 12 17 22",
+        "B) 5 10 15 20",
+        "C) 2 7 12 17",
+        "D) 2 7 12"
+      ],
+      "correct_answer": "C",
+      "explanation": "Arifmetik progressiya: 2, 7, 12, 17 (n = 4 ta had; chegara 2 + 5·4 = 22 kirmaydi)."
+    },
+    {
+      "id": 226,
+      "uid": "E-2-226",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "concepts": [
+        "4.8.c1",
+        "4.8.c3"
+      ],
+      "question": "Qaysi `range` ifodalari aynan **5 ta** element beradi?",
+      "options": [
+        "A) `range(1, 5)`",
+        "B) `range(0, 10, 2)`",
+        "C) `range(5)`",
+        "D) `range(1, 6)`"
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "range(5): 0–4; range(1, 6): 1–5; range(0, 10, 2): 0, 2, 4, 6, 8 — beshtadan; range(1, 5): 1–4, yaʼni 4 ta."
+    },
+    {
+      "id": 227,
+      "uid": "E-2-227",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "concepts": [
+        "4.8.c5"
+      ],
+      "question": "Qaysi `range` ifodalari **boʻsh** ketma-ketlik beradi?",
+      "options": [
+        "A) `range(0)`",
+        "B) `range(2, 6)`",
+        "C) `range(3, 3)`",
+        "D) `range(5, 1, -1)`"
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "range(0) va range(3, 3) — element yoʻq; range(5, 1, -1) — 5, 4, 3, 2; range(2, 6) — 2, 3, 4, 5."
+    },
+    {
+      "id": 228,
+      "uid": "E-2-228",
+      "part": 2,
+      "topic": "range()",
+      "topic_number": "4.8",
+      "type": "true_false",
+      "difficulty": "easy",
+      "concepts": [
+        "4.8.c1"
+      ],
+      "question": "`range(1, 10, 2)` ketma-ketligiga 10 soni ham kiradi.",
+      "correct_answer": "False",
+      "explanation": "Oxirgi qiymat (10) hech qachon kirmaydi; ketma-ketlik 1, 3, 5, 7, 9."
+    }
+  ],
+  "practical_problems": [
+    {
+      "id": 1,
+      "unit": 1,
+      "title": "Taksi narxi",
+      "description": "Taksi hisoblagichi: dastlabki 3 km uchun narx qatʼiy — 8000 soʻm. Undan keyingi har bir km uchun 2500 soʻm qoʻshiladi.\n\nKirish: bitta butun son — bosib oʻtilgan masofa (km), 1 dan katta yoki teng.\n\nChiqish: bitta qator — `Narx: X` (X — butun son).",
+      "input_example": "2",
+      "output_example": "Narx: 8000",
+      "topics_used": [
+        "if / elif / else"
+      ],
+      "difficulty": "easy",
+      "tests": [
+        {
+          "input": "2",
+          "output": "Narx: 8000",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Narx: 18000",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "Narx: 8000",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Narx: 25500",
+          "hidden": true
+        },
+        {
+          "input": "25",
+          "output": "Narx: 63000",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "unit": 1,
+      "title": "Imtihon bahosi",
+      "description": "Imtihon balli (0 dan 100 gacha) baholarga aylantiriladi: 86–100 → 5, 71–85 → 4, 56–70 → 3, 0–55 → 2.\n\nKirish: bitta butun son — ball.\n\nChiqish: bitta qator — `Baho: X`.",
+      "input_example": "90",
+      "output_example": "Baho: 5",
+      "topics_used": [
+        "if / elif / else"
+      ],
+      "difficulty": "medium",
+      "tests": [
+        {
+          "input": "90",
+          "output": "Baho: 5",
+          "hidden": false
+        },
+        {
+          "input": "71",
+          "output": "Baho: 4",
+          "hidden": false
+        },
+        {
+          "input": "100",
+          "output": "Baho: 5",
+          "hidden": true
+        },
+        {
+          "input": "86",
+          "output": "Baho: 5",
+          "hidden": true
+        },
+        {
+          "input": "85",
+          "output": "Baho: 4",
+          "hidden": true
+        },
+        {
+          "input": "70",
+          "output": "Baho: 3",
+          "hidden": true
+        },
+        {
+          "input": "56",
+          "output": "Baho: 3",
+          "hidden": true
+        },
+        {
+          "input": "55",
+          "output": "Baho: 2",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Baho: 2",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "unit": 1,
+      "title": "Uchburchak turi",
+      "description": "Uchburchakning uchta tomoni berilgan. Uning turini aniqlang.\n\nKirish: uch qator — tomonlar a, b, c (butun musbat sonlar).\n\nChiqish: bitta qator:\n`Teng tomonli` — uchala tomon teng;\n`Teng yonli` — aynan ikkita tomon teng;\n`Turli tomonli` — barcha tomonlar har xil.",
+      "input_example": "3\n3\n3",
+      "output_example": "Teng tomonli",
+      "topics_used": [
+        "if / elif / else"
+      ],
+      "difficulty": "medium",
+      "tests": [
+        {
+          "input": "3\n3\n3",
+          "output": "Teng tomonli",
+          "hidden": false
+        },
+        {
+          "input": "3\n3\n5",
+          "output": "Teng yonli",
+          "hidden": false
+        },
+        {
+          "input": "3\n5\n3",
+          "output": "Teng yonli",
+          "hidden": true
+        },
+        {
+          "input": "5\n3\n3",
+          "output": "Teng yonli",
+          "hidden": true
+        },
+        {
+          "input": "4\n5\n6",
+          "output": "Turli tomonli",
+          "hidden": true
+        },
+        {
+          "input": "7\n7\n7",
+          "output": "Teng tomonli",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "unit": 1,
+      "title": "Bankomat",
+      "description": "Bankomatdan pul yechish: yechiladigan summa 10000 ga karrali boʻlishi kerak. Karrali boʻlsa va hisobda mablagʻ yetarli boʻlsa — yangi balans chiqariladi.\n\nKirish: ikki qator — balans va yechiladigan summa (butun sonlar).\n\nChiqish: bitta qator:\nagar summa 10000 ga karrali emas boʻlsa — `Summa 10000 ga karrali bolishi kerak`;\naks holda, summa balansdan katta boʻlsa — `Mablag yetmaydi`;\naks holda — `Yangi balans: X`.",
+      "input_example": "500000\n200000",
+      "output_example": "Yangi balans: 300000",
+      "topics_used": [
+        "Ichma-ich if va pass"
+      ],
+      "difficulty": "hard",
+      "tests": [
+        {
+          "input": "500000\n200000",
+          "output": "Yangi balans: 300000",
+          "hidden": false
+        },
+        {
+          "input": "100000\n150000",
+          "output": "Mablag yetmaydi",
+          "hidden": false
+        },
+        {
+          "input": "50000\n25000",
+          "output": "Summa 10000 ga karrali bolishi kerak",
+          "hidden": true
+        },
+        {
+          "input": "80000\n80000",
+          "output": "Yangi balans: 0",
+          "hidden": true
+        },
+        {
+          "input": "30000\n0",
+          "output": "Yangi balans: 30000",
+          "hidden": true
+        },
+        {
+          "input": "90000\n100000",
+          "output": "Mablag yetmaydi",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "unit": 1,
+      "title": "Sport zal obunasi",
+      "description": "Sport zal obuna narxi: 7 yoshgacha — bepul; 65 yosh va undan katta — 40000; boshqalar uchun talaba boʻlsa 50000, boʻlmasa 80000.\n\nKirish: ikki qator — yosh (butun son) va talaba ekanligi (`ha` yoki `yoq`).\n\nChiqish: bitta qator — `Bepul` yoki `Narx: X`.",
+      "input_example": "5\nyoq",
+      "output_example": "Bepul",
+      "topics_used": [
+        "Ichma-ich if va pass"
+      ],
+      "difficulty": "medium",
+      "tests": [
+        {
+          "input": "5\nyoq",
+          "output": "Bepul",
+          "hidden": false
+        },
+        {
+          "input": "20\nha",
+          "output": "Narx: 50000",
+          "hidden": false
+        },
+        {
+          "input": "70\nyoq",
+          "output": "Narx: 40000",
+          "hidden": true
+        },
+        {
+          "input": "30\nyoq",
+          "output": "Narx: 80000",
+          "hidden": true
+        },
+        {
+          "input": "7\nyoq",
+          "output": "Narx: 80000",
+          "hidden": true
+        },
+        {
+          "input": "64\nha",
+          "output": "Narx: 50000",
+          "hidden": true
+        },
+        {
+          "input": "65\nha",
+          "output": "Narx: 40000",
+          "hidden": true
+        },
+        {
+          "input": "6\nha",
+          "output": "Bepul",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "unit": 1,
+      "title": "Hafta kuni",
+      "description": "Hafta kunining raqami (1 — dushanba … 7 — yakshanba) boʻyicha nomini chiqaring. 6 va 7 raqamlari uchun `Dam olish` chiqariladi. Boshqa qiymat uchun — `Xato`.\n\nKirish: bitta butun son.\n\nChiqish: bitta qator: `Dushanba`, `Seshanba`, `Chorshanba`, `Payshanba`, `Juma`, `Dam olish` yoki `Xato`.",
+      "input_example": "3",
+      "output_example": "Chorshanba",
+      "topics_used": [
+        "match-case"
+      ],
+      "difficulty": "easy",
+      "tests": [
+        {
+          "input": "3",
+          "output": "Chorshanba",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Dam olish",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Dushanba",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "Juma",
+          "hidden": true
+        },
+        {
+          "input": "6",
+          "output": "Dam olish",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Xato",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "Xato",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "unit": 1,
+      "title": "Oddiy kalkulyator",
+      "description": "Kalkulyator ikkita son va amal belgisini oladi. Amallar: `+`, `-`, `*`, `/` (oddiy boʻlish — natija kasr, masalan 4.0). Nolga boʻlish urinishida `Nolga bolish mumkin emas` chiqariladi. Boshqa belgi uchun — `Nomalum amal`.\n\nKirish: uch qator — birinchi butun son, amal belgisi, ikkinchi butun son.\n\nChiqish: bitta qator — natija yoki xabar.",
+      "input_example": "6\n*\n7",
+      "output_example": "42",
+      "topics_used": [
+        "match-case"
+      ],
+      "difficulty": "hard",
+      "tests": [
+        {
+          "input": "6\n*\n7",
+          "output": "42",
+          "hidden": false
+        },
+        {
+          "input": "9\n/\n0",
+          "output": "Nolga bolish mumkin emas",
+          "hidden": false
+        },
+        {
+          "input": "8\n/\n2",
+          "output": "4.0",
+          "hidden": true
+        },
+        {
+          "input": "7\n/\n2",
+          "output": "3.5",
+          "hidden": true
+        },
+        {
+          "input": "5\n-\n9",
+          "output": "-4",
+          "hidden": true
+        },
+        {
+          "input": "4\n+\n6",
+          "output": "10",
+          "hidden": true
+        },
+        {
+          "input": "3\n%\n2",
+          "output": "Nomalum amal",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "unit": 1,
+      "title": "Sinf hisoboti",
+      "description": "Sinfdagi oʻquvchilarning ballari bor. Umumiy yigʻindi, 60 va undan yuqori ball olganlar soni va eng yuqori ballni toping.\n\nKirish: birinchi qatorda n — oʻquvchilar soni, keyingi n ta qatorda har birining bali (butun son, 0 dan 100 gacha).\n\nChiqish: 3 qator:\n`Jami: X`\n`Otganlar: Y`\n`Eng yuqori: Z`",
+      "input_example": "3\n70\n50\n90",
+      "output_example": "Jami: 210\nOtganlar: 2\nEng yuqori: 90",
+      "topics_used": [
+        "for sikli va for…else"
+      ],
+      "difficulty": "medium",
+      "tests": [
+        {
+          "input": "3\n70\n50\n90",
+          "output": "Jami: 210\nOtganlar: 2\nEng yuqori: 90",
+          "hidden": false
+        },
+        {
+          "input": "1\n40",
+          "output": "Jami: 40\nOtganlar: 0\nEng yuqori: 40",
+          "hidden": false
+        },
+        {
+          "input": "4\n60\n59\n100\n0",
+          "output": "Jami: 219\nOtganlar: 2\nEng yuqori: 100",
+          "hidden": true
+        },
+        {
+          "input": "2\n55\n45",
+          "output": "Jami: 100\nOtganlar: 0\nEng yuqori: 55",
+          "hidden": true
+        },
+        {
+          "input": "5\n61\n62\n63\n64\n65",
+          "output": "Jami: 315\nOtganlar: 5\nEng yuqori: 65",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "unit": 1,
+      "title": "Tub son",
+      "description": "Berilgan son tub yoki murakkab ekanini aniqlang (tub son — faqat 1 ga va oʻziga boʻlinadi).\n\nKirish: bitta butun son n (2 ≤ n ≤ 10000).\n\nChiqish: bitta qator — `Tub` yoki `Murakkab`.",
+      "input_example": "29",
+      "output_example": "Tub",
+      "topics_used": [
+        "for sikli va for…else"
+      ],
+      "difficulty": "hard",
+      "tests": [
+        {
+          "input": "29",
+          "output": "Tub",
+          "hidden": false
+        },
+        {
+          "input": "15",
+          "output": "Murakkab",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "Tub",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "Murakkab",
+          "hidden": true
+        },
+        {
+          "input": "97",
+          "output": "Tub",
+          "hidden": true
+        },
+        {
+          "input": "91",
+          "output": "Murakkab",
+          "hidden": true
+        },
+        {
+          "input": "49",
+          "output": "Murakkab",
+          "hidden": true
+        },
+        {
+          "input": "9973",
+          "output": "Tub",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "unit": 1,
+      "title": "Parol ishonchliligi",
+      "description": "Parol ishonchli deb hisoblanadi, agar uning uzunligi kamida 8 belgi boʻlsa va kamida bitta raqam hamda kamida bitta harf (lotin) boʻlsa.\n\nKirish: bitta qator — parol (probelsiz).\n\nChiqish: bitta qator — `Ishonchli` yoki `Zaif`.",
+      "input_example": "mirae2026",
+      "output_example": "Ishonchli",
+      "topics_used": [
+        "for sikli va for…else"
+      ],
+      "difficulty": "hard",
+      "tests": [
+        {
+          "input": "mirae2026",
+          "output": "Ishonchli",
+          "hidden": false
+        },
+        {
+          "input": "12345678",
+          "output": "Zaif",
+          "hidden": false
+        },
+        {
+          "input": "abc1",
+          "output": "Zaif",
+          "hidden": true
+        },
+        {
+          "input": "abcdefgh",
+          "output": "Zaif",
+          "hidden": true
+        },
+        {
+          "input": "A1b2C3d4",
+          "output": "Ishonchli",
+          "hidden": true
+        },
+        {
+          "input": "!!!!!!!!1a",
+          "output": "Ishonchli",
+          "hidden": true
+        },
+        {
+          "input": "1234567a",
+          "output": "Ishonchli",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "unit": 2,
+      "title": "Yulduzchali uchburchak",
+      "description": "Berilgan n uchun n qatorli oʻsib boruvchi yulduzcha uchburchagini chizing: 1-qatorda 1 ta, 2-qatorda 2 ta, … n-qatorda n ta `*`.\n\nKirish: bitta butun son n (1 ≤ n ≤ 10).\n\nChiqish: n ta qator.",
+      "input_example": "3",
+      "output_example": "*\n**\n***",
+      "topics_used": [
+        "Ichma-ich sikllar"
+      ],
+      "difficulty": "easy",
+      "tests": [
+        {
+          "input": "3",
+          "output": "*\n**\n***",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "*\n**",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "*\n**\n***\n****\n*****",
+          "hidden": true
+        },
+        {
+          "input": "6",
+          "output": "*\n**\n***\n****\n*****\n******",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "unit": 2,
+      "title": "Koʻpaytirish jadvali",
+      "description": "n × n koʻpaytirish jadvalini chiqaring: i-qator va j-ustundagi son i · j. Sonlar bitta boʻsh joy bilan ajratiladi, qator oxirida ortiqcha boʻsh joy boʻlmasin.\n\nKirish: bitta butun son n (1 ≤ n ≤ 9).\n\nChiqish: n ta qator, har birida n ta son.",
+      "input_example": "3",
+      "output_example": "1 2 3\n2 4 6\n3 6 9",
+      "topics_used": [
+        "Ichma-ich sikllar"
+      ],
+      "difficulty": "medium",
+      "tests": [
+        {
+          "input": "3",
+          "output": "1 2 3\n2 4 6\n3 6 9",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1 2\n2 4",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "1 2 3 4\n2 4 6 8\n3 6 9 12\n4 8 12 16",
+          "hidden": true
+        },
+        {
+          "input": "6",
+          "output": "1 2 3 4 5 6\n2 4 6 8 10 12\n3 6 9 12 15 18\n4 8 12 16 20 24\n5 10 15 20 25 30\n6 12 18 24 30 36",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "unit": 2,
+      "title": "Futbol juftliklari",
+      "description": "n ta jamoa chempionatda oʻynaydi, har bir juftlik faqat bir marta uchrashadi. Jamoalar 1 dan n gacha raqamlangan.\n\nKirish: bitta butun son n (1 ≤ n ≤ 8).\n\nChiqish: har bir oʻyinni `i-j` koʻrinishida (i < j) tartib bilan alohida qatorda chiqaring (avval i boʻyicha, keyin j boʻyicha oʻsish tartibida), oxirgi qatorda — `Jami: K`.",
+      "input_example": "3",
+      "output_example": "1-2\n1-3\n2-3\nJami: 3",
+      "topics_used": [
+        "Ichma-ich sikllar"
+      ],
+      "difficulty": "hard",
+      "tests": [
+        {
+          "input": "3",
+          "output": "1-2\n1-3\n2-3\nJami: 3",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1-2\nJami: 1",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Jami: 0",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "1-2\n1-3\n1-4\n2-3\n2-4\n3-4\nJami: 6",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "1-2\n1-3\n1-4\n1-5\n2-3\n2-4\n2-5\n3-4\n3-5\n4-5\nJami: 10",
+          "hidden": true
+        },
+        {
+          "input": "8",
+          "output": "1-2\n1-3\n1-4\n1-5\n1-6\n1-7\n1-8\n2-3\n2-4\n2-5\n2-6\n2-7\n2-8\n3-4\n3-5\n3-6\n3-7\n3-8\n4-5\n4-6\n4-7\n4-8\n5-6\n5-7\n5-8\n6-7\n6-8\n7-8\nJami: 28",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "unit": 2,
+      "title": "Raqamlar tahlili",
+      "description": "Musbat butun sonning nechta raqamdan iboratligini va raqamlari yigʻindisini toping (son satr sifatida emas, arifmetik amallar bilan ishlang).\n\nKirish: bitta butun son n (1 ≤ n ≤ 10⁹).\n\nChiqish: 2 qator:\n`Raqamlar soni: X`\n`Yigindi: Y`",
+      "input_example": "48035",
+      "output_example": "Raqamlar soni: 5\nYigindi: 20",
+      "topics_used": [
+        "while sikli va cheksiz sikllar"
+      ],
+      "difficulty": "medium",
+      "tests": [
+        {
+          "input": "48035",
+          "output": "Raqamlar soni: 5\nYigindi: 20",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Raqamlar soni: 1\nYigindi: 7",
+          "hidden": false
+        },
+        {
+          "input": "100",
+          "output": "Raqamlar soni: 3\nYigindi: 1",
+          "hidden": true
+        },
+        {
+          "input": "999",
+          "output": "Raqamlar soni: 3\nYigindi: 27",
+          "hidden": true
+        },
+        {
+          "input": "1000000",
+          "output": "Raqamlar soni: 7\nYigindi: 1",
+          "hidden": true
+        },
+        {
+          "input": "12345",
+          "output": "Raqamlar soni: 5\nYigindi: 15",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "unit": 2,
+      "title": "Omonat",
+      "description": "Bankdagi omonat har yil oxirida yillik foiz hisobiga oshadi: summa = summa + summa * foiz // 100 (butun boʻlish). Summa maqsadga yetishi uchun necha yil kerakligini va shu paytdagi summani toping.\n\nKirish: uch qator — boshlangʻich summa (≥ 1000), yillik foiz (1 dan 100 gacha), maqsad summa.\n\nChiqish: 2 qator:\n`Yil: Y`\n`Summa: S`\n\nAgar boshlangʻich summa maqsadga yetgan boʻlsa — `Yil: 0`.",
+      "input_example": "1000000\n10\n1200000",
+      "output_example": "Yil: 2\nSumma: 1210000",
+      "topics_used": [
+        "while sikli va cheksiz sikllar"
+      ],
+      "difficulty": "hard",
+      "tests": [
+        {
+          "input": "1000000\n10\n1200000",
+          "output": "Yil: 2\nSumma: 1210000",
+          "hidden": false
+        },
+        {
+          "input": "2000000\n50\n2000000",
+          "output": "Yil: 0\nSumma: 2000000",
+          "hidden": false
+        },
+        {
+          "input": "1000\n100\n5000",
+          "output": "Yil: 3\nSumma: 8000",
+          "hidden": true
+        },
+        {
+          "input": "5000000\n20\n9000000",
+          "output": "Yil: 4\nSumma: 10368000",
+          "hidden": true
+        },
+        {
+          "input": "1000\n1\n1100",
+          "output": "Yil: 10\nSumma: 1100",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "unit": 2,
+      "title": "Xaridlar yigʻindisi",
+      "description": "Kassir xaridlar summasini birin-ketin kiritadi; 0 kiritilsa — oʻqish tugaydi (0 hisobga kirmaydi). Xaridlar soni, umumiy yigʻindi va eng katta xaridni chiqaring. Kamida bitta xarid kiritiladi; summalar manfiy ham boʻlishi mumkin (qaytarilgan tovar).\n\nKirish: har qatorda bittadan butun son; oxirgi qator — 0.\n\nChiqish: 3 qator:\n`Soni: X`\n`Yigindi: Y`\n`Eng katta: Z`",
+      "input_example": "5\n3\n9\n0",
+      "output_example": "Soni: 3\nYigindi: 17\nEng katta: 9",
+      "topics_used": [
+        "while sikli va cheksiz sikllar"
+      ],
+      "difficulty": "medium",
+      "tests": [
+        {
+          "input": "5\n3\n9\n0",
+          "output": "Soni: 3\nYigindi: 17\nEng katta: 9",
+          "hidden": false
+        },
+        {
+          "input": "-4\n-2\n0",
+          "output": "Soni: 2\nYigindi: -6\nEng katta: -2",
+          "hidden": false
+        },
+        {
+          "input": "100\n0",
+          "output": "Soni: 1\nYigindi: 100\nEng katta: 100",
+          "hidden": true
+        },
+        {
+          "input": "7\n-7\n7\n0",
+          "output": "Soni: 3\nYigindi: 7\nEng katta: 7",
+          "hidden": true
+        },
+        {
+          "input": "1\n2\n3\n4\n5\n0",
+          "output": "Soni: 5\nYigindi: 15\nEng katta: 5",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "unit": 2,
+      "title": "Reyting jadvali",
+      "description": "Oʻquvchilarning ismlari va ballari berilgan. Har bir oʻquvchini tartib raqami bilan chiqaring va eng yuqori ball egasini toping (ballar teng boʻlsa — roʻyxatda birinchisi).\n\nKirish: 3 qator — n (oʻquvchilar soni), ismlar (probel bilan ajratilgan), ballar (probel bilan ajratilgan, butun sonlar).\n\nChiqish: n ta qator `T. Ism: ball` (T — 1 dan boshlanadigan tartib raqami), oxirgi qator — `Eng yuqori: Ism`.",
+      "input_example": "3\nAli Vali Gani\n90 75 82",
+      "output_example": "1. Ali: 90\n2. Vali: 75\n3. Gani: 82\nEng yuqori: Ali",
+      "topics_used": [
+        "Iterable obyektlar"
+      ],
+      "difficulty": "medium",
+      "tests": [
+        {
+          "input": "3\nAli Vali Gani\n90 75 82",
+          "output": "1. Ali: 90\n2. Vali: 75\n3. Gani: 82\nEng yuqori: Ali",
+          "hidden": false
+        },
+        {
+          "input": "2\nSoli Dilnoza\n60 60",
+          "output": "1. Soli: 60\n2. Dilnoza: 60\nEng yuqori: Soli",
+          "hidden": false
+        },
+        {
+          "input": "1\nOlim\n100",
+          "output": "1. Olim: 100\nEng yuqori: Olim",
+          "hidden": true
+        },
+        {
+          "input": "4\nA B C D\n10 40 40 20",
+          "output": "1. A: 10\n2. B: 40\n3. C: 40\n4. D: 20\nEng yuqori: B",
+          "hidden": true
+        },
+        {
+          "input": "3\nX Y Z\n1 2 3",
+          "output": "1. X: 1\n2. Y: 2\n3. Z: 3\nEng yuqori: Z",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "unit": 2,
+      "title": "Sonlar statistikasi",
+      "description": "Bir qatorda probel bilan ajratilgan butun sonlar berilgan. Eng kichigi, eng kattasi, yigʻindisi va oʻrtachasini (yigʻindi / soni — oddiy boʻlish, natija kasr, masalan 18.0) toping.\n\nKirish: bitta qator — kamida bitta son.\n\nChiqish: 4 qator:\n`Eng kichik: A`\n`Eng katta: B`\n`Yigindi: C`\n`Ortacha: D`",
+      "input_example": "4 8 15 16 23 42",
+      "output_example": "Eng kichik: 4\nEng katta: 42\nYigindi: 108\nOrtacha: 18.0",
+      "topics_used": [
+        "Iterable obyektlar"
+      ],
+      "difficulty": "easy",
+      "tests": [
+        {
+          "input": "4 8 15 16 23 42",
+          "output": "Eng kichik: 4\nEng katta: 42\nYigindi: 108\nOrtacha: 18.0",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "Eng kichik: 5\nEng katta: 5\nYigindi: 5\nOrtacha: 5.0",
+          "hidden": false
+        },
+        {
+          "input": "-3 3",
+          "output": "Eng kichik: -3\nEng katta: 3\nYigindi: 0\nOrtacha: 0.0",
+          "hidden": true
+        },
+        {
+          "input": "10 20 30 40",
+          "output": "Eng kichik: 10\nEng katta: 40\nYigindi: 100\nOrtacha: 25.0",
+          "hidden": true
+        },
+        {
+          "input": "7 7 7",
+          "output": "Eng kichik: 7\nEng katta: 7\nYigindi: 21\nOrtacha: 7.0",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "unit": 2,
+      "title": "Arifmetik progressiya",
+      "description": "Arifmetik progressiyaning birinchi hadi, ayirmasi va hadlar soni berilgan. Barcha hadlarni bitta qatorda, boʻsh joy bilan ajratib chiqaring (qator oxirida ortiqcha boʻsh joy boʻlmasin). Ayirma manfiy boʻlishi mumkin, lekin nol emas.\n\nKirish: uch qator — a1, d, n (n ≥ 1).\n\nChiqish: bitta qator.",
+      "input_example": "3\n4\n5",
+      "output_example": "3 7 11 15 19",
+      "topics_used": [
+        "range()"
+      ],
+      "difficulty": "medium",
+      "tests": [
+        {
+          "input": "3\n4\n5",
+          "output": "3 7 11 15 19",
+          "hidden": false
+        },
+        {
+          "input": "10\n-3\n4",
+          "output": "10 7 4 1",
+          "hidden": false
+        },
+        {
+          "input": "1\n1\n1",
+          "output": "1",
+          "hidden": true
+        },
+        {
+          "input": "0\n5\n3",
+          "output": "0 5 10",
+          "hidden": true
+        },
+        {
+          "input": "100\n-25\n5",
+          "output": "100 75 50 25 0",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "unit": 2,
+      "title": "Teskari sanash",
+      "description": "n dan 1 gacha teskari tartibda sonlarni bitta qatorda (boʻsh joy bilan) chiqaring, keyingi qatorda 1 dan n gacha boʻlgan juft sonlarning yigʻindisini chiqaring.\n\nKirish: bitta butun son n (n ≥ 1).\n\nChiqish: 2 qator:\nsonlar qatori;\n`Juftlar yigindisi: S`",
+      "input_example": "5",
+      "output_example": "5 4 3 2 1\nJuftlar yigindisi: 6",
+      "topics_used": [
+        "range()"
+      ],
+      "difficulty": "easy",
+      "tests": [
+        {
+          "input": "5",
+          "output": "5 4 3 2 1\nJuftlar yigindisi: 6",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "1\nJuftlar yigindisi: 0",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "2 1\nJuftlar yigindisi: 2",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "10 9 8 7 6 5 4 3 2 1\nJuftlar yigindisi: 30",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "7 6 5 4 3 2 1\nJuftlar yigindisi: 12",
+          "hidden": true
+        }
+      ]
+    }
+  ]
+}
