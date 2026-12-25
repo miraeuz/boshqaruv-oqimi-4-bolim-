@@ -9769,25 +9769,6 @@
    "variant": 3
   },
   {
-   "id": 3131,
-   "uid": "E-2-131-v3",
-   "part": 2,
-   "topic": "Ichma-ich sikllar",
-   "topic_number": "4.5",
-   "type": "output",
-   "difficulty": "easy",
-   "concepts": [
-    "4.5.c1",
-    "4.5.c2"
-   ],
-   "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfor b in range(4, 6):\n    for d in range(4, 3):\n        print(b - d, end=\" \")\n    print()\n```",
-   "code": "for b in range(4, 6):\n    for d in range(4, 3):\n        print(b - d, end=\" \")\n    print()",
-   "correct_answer": "\n",
-   "explanation": "Ichki sikl tugagach `print()` yangi qatorga oʻtadi. Dastur natijasi yuqoridagi chiqish bloki:\n    \n     (Oʻzgaruvchilar: `b = 5`.)",
-   "family": 131,
-   "variant": 3
-  },
-  {
    "id": 1132,
    "uid": "E-2-132-v1",
    "part": 2,
