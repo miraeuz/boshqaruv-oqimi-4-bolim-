@@ -198,8 +198,9 @@ def main():
             check(f"{scenario}: 3 parts 50/50/20 items", [len(x["itemIds"]) for x in a["parts"]] == [50, 50, 20], str([len(x["itemIds"]) for x in a["parts"]]))
             fams = [QE[i]["family"] for x in a["parts"][:2] for i in x["itemIds"]]
             check(f"{scenario}: one member per question family", len(fams) == len(set(fams)))
-            kinds = {QE[i]["type"] for x in a["parts"][:2] for i in x["itemIds"]}
-            check(f"{scenario}: new types appear in the drawn exam", {"order", "match", "find_line"} <= kinds, str(kinds))
+            for pi_ in (0, 1):
+                cnt = {t_: sum(1 for i in a["parts"][pi_]["itemIds"] if QE[i]["type"] == t_) for t_ in ("order", "match", "find_line")}
+                check(f"{scenario}: part {pi_ + 1} has at least 2 of each new type", all(v >= 2 for v in cnt.values()), str(cnt))
             expected_q, wrong_prob = 0, []
             for pi, part in enumerate(a["parts"]):
                 for n, iid in enumerate(part["itemIds"]):
