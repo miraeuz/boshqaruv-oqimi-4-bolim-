@@ -4,7 +4,7 @@
  * follows this shape — see README "Savollar bankini almashtirish".
  */
 
-export type QuestionType = "single_choice" | "multiple_choice" | "true_false" | "fill_blank" | "output";
+export type QuestionType = "single_choice" | "multiple_choice" | "true_false" | "fill_blank" | "output" | "order" | "match" | "find_line";
 export type Difficulty = "easy" | "medium" | "hard";
 
 export interface RawQuestion {
@@ -18,6 +18,11 @@ export interface RawQuestion {
   correct_answer: string | string[];
   explanation: string;
   topic_number?: string;
+  /** `match` only: right-hand column (outputs), numbered 1..n in this order. */
+  right?: string[];
+  /** Variants of one question share a family (id of the original). One member per family is drawn. */
+  family?: number;
+  variant?: number;
 }
 
 export interface RawProblem {
@@ -65,6 +70,10 @@ export interface Question {
   options: Option[];
   correct: string | string[];
   explanation: string;
+  /** `match` only: right-hand column, numbered 1..n. */
+  right: string[];
+  /** Same-structure siblings share a family; an exam draws one member per family. */
+  family: number;
 }
 
 export interface Problem {
@@ -113,6 +122,7 @@ export function normalizeBank(raw: RawBank, idOffset = 0): Bank {
     const prompt = q.code ? q.question.replace(FENCE_RE, "").trim() : q.question.trim();
     return {
       id: q.id + idOffset,
+      family: (q.family ?? q.id) + idOffset,
       topic: q.topic,
       topicNumber: q.topic_number ?? topicNumbers.get(q.topic),
       type: q.type,
@@ -120,6 +130,7 @@ export function normalizeBank(raw: RawBank, idOffset = 0): Bank {
       prompt,
       code: q.code,
       options,
+      right: q.right ?? [],
       correct: q.correct_answer,
       explanation: q.explanation,
     };

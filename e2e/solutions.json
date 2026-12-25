@@ -1,0 +1,32 @@
+{
+ "exam": {
+  "1": "km = int(input())\nif km <= 3:\n    narx = 8000\nelse:\n    narx = 8000 + (km - 3) * 2500\nprint(\"Narx:\", narx)\n",
+  "2": "ball = int(input())\nif ball >= 86:\n    baho = 5\nelif ball >= 71:\n    baho = 4\nelif ball >= 56:\n    baho = 3\nelse:\n    baho = 2\nprint(\"Baho:\", baho)\n",
+  "3": "a = int(input())\nb = int(input())\nc = int(input())\nif a == b == c:\n    print(\"Teng tomonli\")\nelif a == b or b == c or a == c:\n    print(\"Teng yonli\")\nelse:\n    print(\"Turli tomonli\")\n",
+  "4": "balans = int(input())\nsumma = int(input())\nif summa % 10000 == 0:\n    if summa <= balans:\n        print(\"Yangi balans:\", balans - summa)\n    else:\n        print(\"Mablag yetmaydi\")\nelse:\n    print(\"Summa 10000 ga karrali bolishi kerak\")\n",
+  "5": "yosh = int(input())\ntalaba = input()\nif yosh < 7:\n    print(\"Bepul\")\nelif yosh >= 65:\n    print(\"Narx: 40000\")\nelse:\n    if talaba == \"ha\":\n        print(\"Narx: 50000\")\n    else:\n        print(\"Narx: 80000\")\n",
+  "6": "n = int(input())\nmatch n:\n    case 1:\n        print(\"Dushanba\")\n    case 2:\n        print(\"Seshanba\")\n    case 3:\n        print(\"Chorshanba\")\n    case 4:\n        print(\"Payshanba\")\n    case 5:\n        print(\"Juma\")\n    case 6 | 7:\n        print(\"Dam olish\")\n    case _:\n        print(\"Xato\")\n",
+  "7": "a = int(input())\namal = input()\nb = int(input())\nmatch amal:\n    case \"+\":\n        print(a + b)\n    case \"-\":\n        print(a - b)\n    case \"*\":\n        print(a * b)\n    case \"/\":\n        if b == 0:\n            print(\"Nolga bolish mumkin emas\")\n        else:\n            print(a / b)\n    case _:\n        print(\"Nomalum amal\")\n",
+  "8": "n = int(input())\njami = 0\notdi = 0\neng = 0\nfor i in range(n):\n    b = int(input())\n    jami += b\n    if b >= 60:\n        otdi += 1\n    if b > eng:\n        eng = b\nprint(\"Jami:\", jami)\nprint(\"Otganlar:\", otdi)\nprint(\"Eng yuqori:\", eng)\n",
+  "9": "n = int(input())\nfor d in range(2, int(n ** 0.5) + 1):\n    if n % d == 0:\n        print(\"Murakkab\")\n        break\nelse:\n    print(\"Tub\")\n",
+  "10": "parol = input()\nraqam = 0\nharf = 0\nfor h in parol:\n    if h.isdigit():\n        raqam += 1\n    elif h.isalpha():\n        harf += 1\nif len(parol) >= 8 and raqam >= 1 and harf >= 1:\n    print(\"Ishonchli\")\nelse:\n    print(\"Zaif\")\n",
+  "11": "n = int(input())\nfor i in range(1, n + 1):\n    for j in range(i):\n        print(\"*\", end=\"\")\n    print()\n",
+  "12": "n = int(input())\nfor i in range(1, n + 1):\n    qator = \"\"\n    for j in range(1, n + 1):\n        if j > 1:\n            qator += \" \"\n        qator += str(i * j)\n    print(qator)\n",
+  "13": "n = int(input())\nsoni = 0\nfor i in range(1, n + 1):\n    for j in range(i + 1, n + 1):\n        print(f\"{i}-{j}\")\n        soni += 1\nprint(\"Jami:\", soni)\n",
+  "14": "n = int(input())\nsoni = 0\nyigindi = 0\nwhile n > 0:\n    yigindi += n % 10\n    n //= 10\n    soni += 1\nprint(\"Raqamlar soni:\", soni)\nprint(\"Yigindi:\", yigindi)\n",
+  "15": "summa = int(input())\nfoiz = int(input())\nmaqsad = int(input())\nyil = 0\nwhile summa < maqsad:\n    summa += summa * foiz // 100\n    yil += 1\nprint(\"Yil:\", yil)\nprint(\"Summa:\", summa)\n",
+  "16": "soni = 0\njami = 0\neng = 0\nwhile True:\n    n = int(input())\n    if n == 0:\n        break\n    soni += 1\n    jami += n\n    if soni == 1 or n > eng:\n        eng = n\nprint(\"Soni:\", soni)\nprint(\"Yigindi:\", jami)\nprint(\"Eng katta:\", eng)\n",
+  "17": "n = int(input())\nismlar = input().split()\nballar = input().split()\neng = -1\nkim = \"\"\nfor i, ism in enumerate(ismlar, start=1):\n    b = int(ballar[i - 1])\n    print(f\"{i}. {ism}: {b}\")\n    if b > eng:\n        eng = b\n        kim = ism\nprint(\"Eng yuqori:\", kim)\n",
+  "18": "sonlar = []\nfor s in input().split():\n    sonlar.append(int(s))\nprint(\"Eng kichik:\", min(sonlar))\nprint(\"Eng katta:\", max(sonlar))\nprint(\"Yigindi:\", sum(sonlar))\nprint(\"Ortacha:\", sum(sonlar) / len(sonlar))\n",
+  "19": "a1 = int(input())\nd = int(input())\nn = int(input())\nqator = \"\"\nfor x in range(a1, a1 + d * n, d):\n    qator += str(x) + \" \"\nprint(qator.strip())\n",
+  "20": "n = int(input())\nqator = \"\"\nfor i in range(n, 0, -1):\n    qator += str(i) + \" \"\nprint(qator.strip())\njami = 0\nfor i in range(2, n + 1, 2):\n    jami += i\nprint(\"Juftlar yigindisi:\", jami)\n"
+ },
+ "sample": {
+  "1": "m3 = int(input())\nif m3 <= 10:\n    tolov = m3 * 2000\nelse:\n    tolov = 10 * 2000 + (m3 - 10) * 3500\nprint(\"Tolov:\", tolov)\n",
+  "2": "rang = input()\nmatch rang:\n    case \"qizil\":\n        print(\"Toxta\")\n    case \"sariq\":\n        print(\"Tayyorlan\")\n    case \"yashil\":\n        print(\"Yur\")\n    case _:\n        print(\"Nomalum\")\n",
+  "3": "n = int(input())\np = 1\nfor i in range(1, n + 1):\n    p *= i\nprint(p)\n",
+  "4": "n = int(input())\nfor i in range(n):\n    for j in range(n):\n        print(\"#\", end=\"\")\n    print()\n",
+  "5": "n = int(input())\nsoni = 0\nwhile n % 2 == 0:\n    n //= 2\n    soni += 1\nprint(soni)\n",
+  "6": "a = int(input())\nb = int(input())\nqator = \"\"\nfor x in range(a, b + 1):\n    qator += str(x) + \" \"\nprint(qator.strip())\n"
+ }
+}

@@ -27,7 +27,17 @@ export function poolFor(part: PartConfig, bank: Bank): number[] {
  */
 export function drawPart(part: PartConfig, bank: Bank, seed: number): number[] {
   const rng = createRng(seed);
-  const pool = poolFor(part, bank);
+  let pool = poolFor(part, bank);
+  if (part.kind === "questions") {
+    // One random member of every family: neighbours get different (same-structure) variants.
+    const fam = new Map<number, number[]>();
+    const famOf = new Map(bank.questions.map((q) => [q.id, q.family]));
+    for (const id of pool) {
+      const f = famOf.get(id) ?? id;
+      fam.set(f, [...(fam.get(f) ?? []), id]);
+    }
+    pool = [...fam.values()].map((members) => members[Math.floor(rng() * members.length)]);
+  }
   const count = Math.min(part.count, pool.length);
   let picked: number[];
 

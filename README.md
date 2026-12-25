@@ -30,3 +30,13 @@ Hamma narsa `src/config/exam.config.ts` da (qismlar, vaqt, savollar soni, `carry
 
 ## Deploy
 `main` ga push → `.github/workflows/deploy.yml` GitHub Pages ga chiqaradi (Settings → Pages → Source: GitHub Actions).
+
+## Savol turlari va oilalar (yangi)
+`single_choice`, `multiple_choice`, `true_false`, `output`, `fill_blank` va yangilari:
+- `order` — aralashib ketgan kod qatorlarini (chekinishlar bilan) toʻgʻri tartibga qoʻying (faqat bitta tartib ishlaydi — generator tekshiradi);
+- `match` — 4 ta kod parchasini 4 ta natija bilan juftlang;
+- `find_line` — xatoga olib keladigan qatorni toping.
+
+Har bir savol — "oila": bir xil tuzilmadagi, lekin qiymatlari boshqacha variantlar (`family`, `variant`). Har bir talabaga oiladan bitta tasodifiy a'zo tushadi. Javoblar kodni ishga tushirib hisoblangan.
+
+`main` dan boshqa shoxlarga push → `CI (tekshiruv)`: bank tekshiruvi, tur tekshiruvi, build va brauzerda toʻliq test (`e2e/e2e.py`).

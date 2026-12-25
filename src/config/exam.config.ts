@@ -38,6 +38,8 @@ export interface ExamDef {
   topics: string[];
   parts: PartConfig[];
   passPercent: number;
+  /** Which question bank to draw from. */
+  bank: "exam" | "sample";
   /** "exam" — real test (needs a Telegram code, results are sent). "sample" — open practice. */
   mode: "exam" | "sample";
   /** Time left in a finished part is added to the next part (cumulative). */
@@ -56,6 +58,7 @@ export const exams: ExamDef[] = [
     id: "exam",
     kind: "final",
     mode: "exam",
+    bank: "exam",
     carryOver: true,
     instantFeedback: false,
     allowReturn: false,
@@ -74,6 +77,7 @@ export const exams: ExamDef[] = [
     id: "sample",
     kind: "topic",
     mode: "sample",
+    bank: "sample",
     carryOver: false,
     instantFeedback: true,
     allowReturn: true,

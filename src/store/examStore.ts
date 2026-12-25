@@ -248,7 +248,7 @@ export const useExam = create<ExamState>()((set, get) => {
       setActiveExam(examId);
       const seed = newSeed();
       const now = Date.now();
-      const bank = bankFor(getExam(examId).mode);
+      const bank = bankFor(getExam(examId).bank);
       const parts: PartRuntime[] = getExam(examId).parts.map((cfg, i) => {
         const itemIds = drawPart(cfg, bank, seed + i * 7919);
         const optionOrders: Record<number, string[]> = {};

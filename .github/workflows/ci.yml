@@ -1,0 +1,36 @@
+name: CI (tekshiruv)
+
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run validate:bank
+      - run: npm run typecheck
+      - run: npm run build
+        env:
+          BASE_PATH: /ci/
+          VITE_TG_BOT_TOKEN: "000000:ci-test-token"
+          VITE_TG_CHAT_ID: "-1"
+      - name: Brauzer testi (Playwright)
+        env:
+          ATTEMPT_KEY: "pa-flow:attempt:v1"
+          CODE_KEY: "pa-flow:code:v1"
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+          BASE_PATH=/ci/ npx vite preview --host 127.0.0.1 --port 4173 > /tmp/preview.log 2>&1 &
+          sleep 4
+          python3 e2e/e2e.py
+      - if: failure()
+        run: cat /tmp/preview.log || true

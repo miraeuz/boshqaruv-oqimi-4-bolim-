@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { examConfig } from "@/config/exam.config";
 import type { Question } from "@/data/schema";
 import { typeLabel } from "@/lib/format";
-import type { Answer } from "@/lib/grading";
+import { answerToText, type Answer } from "@/lib/grading";
 import type { ExamResults, ItemResult, ItemVerdict } from "@/lib/results";
 import { cn } from "@/lib/utils";
 import type { Attempt } from "@/store/examStore";
@@ -86,6 +86,13 @@ function QuestionDetail({ q, answer, order, verdict }: { q: Question; answer: An
         <OutputPair
           yours={answer?.kind === "choice" ? (answer.value === "True" ? "Toʻgʻri" : "Notoʻgʻri") : ""}
           correct={reveal ? (q.correct === "True" ? "Toʻgʻri" : "Notoʻgʻri") : "•••"}
+          ok={verdict === "correct"}
+        />
+      )}
+      {(q.type === "order" || q.type === "match" || q.type === "find_line") && (
+        <OutputPair
+          yours={answerToText(q, answer, () => "")}
+          correct={reveal ? answerToText(q, q.type === "find_line" ? { kind: "choice", value: String(q.correct) } : { kind: "text", value: String(q.correct) }, () => "") : "•••"}
           ok={verdict === "correct"}
         />
       )}

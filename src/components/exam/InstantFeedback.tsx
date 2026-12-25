@@ -38,7 +38,7 @@ export function InstantFeedback({
   const correct: Answer =
     q.type === "multiple_choice"
       ? { kind: "multi", values: q.correct as string[] }
-      : q.type === "single_choice" || q.type === "true_false"
+      : q.type === "single_choice" || q.type === "true_false" || q.type === "find_line"
         ? { kind: "choice", value: String(q.correct) }
         : { kind: "text", value: String(q.correct) };
   return (
@@ -52,7 +52,7 @@ export function InstantFeedback({
       </p>
       {!ok && (
         <p className="mt-2 text-sm">
-          Toʻgʻri javob: <span className="font-mono font-semibold">{answerToText(q, correct, labelOf)}</span>
+          Toʻgʻri javob: <span className="whitespace-pre-wrap font-mono font-semibold">{answerToText(q, correct, labelOf)}</span>
         </p>
       )}
       <RichText text={q.explanation} className="mt-2 text-[0.875rem] leading-relaxed text-foreground/90" />
